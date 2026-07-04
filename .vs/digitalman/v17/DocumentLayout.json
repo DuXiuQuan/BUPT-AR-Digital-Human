@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\bupt333\\digitalman\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9B8D58BF-5402-3D13-4A1B-5EBDFA964F31}|Assembly-CSharp.csproj|g:\\bupt333\\digitalman\\assets\\script\\imagetargetspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B8D58BF-5402-3D13-4A1B-5EBDFA964F31}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\imagetargetspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ImageTargetSpawner.cs",
+              "DocumentMoniker": "G:\\bupt333\\digitalman\\Assets\\Script\\ImageTargetSpawner.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\ImageTargetSpawner.cs",
+              "ToolTip": "G:\\bupt333\\digitalman\\Assets\\Script\\ImageTargetSpawner.cs",
+              "RelativeToolTip": "Assets\\Script\\ImageTargetSpawner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-04T10:15:15.929Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
