@@ -344,6 +344,7 @@ GameObject:
   - component: {fileID: 1254886807}
   - component: {fileID: 1254886806}
   - component: {fileID: 1254886808}
+  - component: {fileID: 1254886809}
   m_Layer: 0
   m_HasEditorInfo: 1
   m_Name: XR Origin (Mobile AR)
@@ -464,7 +465,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1254886800}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d5f58129dfbc94840957a3a9472f9963, type: 3}
   m_Name: 
@@ -475,6 +476,25 @@ MonoBehaviour:
   positionOffset: {x: 0, y: 0, z: 0}
   rotationOffsetEuler: {x: 0, y: 0, z: 0}
   scaleMultiplier: 1
+  showDebugOverlay: 1
+--- !u!114 &1254886809
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1254886800}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00753a456f4385541b12f01b2e9ee817, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  trackedImageManager: {fileID: 1254886807}
+  avatarPrefab: {fileID: 1588524308147906143, guid: 58b0408e663089543b069749a2e1d167, type: 3}
+  targetImageName: BUPTLogo
+  positionOffset: {x: 0, y: 0, z: 0}
+  rotationOffsetEuler: {x: 0, y: 180, z: 0}
+  scaleMultiplier: 0.2
   showDebugOverlay: 1
 --- !u!1 &1446622732
 GameObject:

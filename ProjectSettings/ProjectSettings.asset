@@ -177,12 +177,7 @@ PlayerSettings:
   visionOSBundleVersion: 1.0
   tvOSBundleVersion: 1.0
   bundleVersion: 0.1
-  preloadedAssets:
-  - {fileID: 4899173745254289367, guid: e4bbbcad7f7ed9e44a60a593b76a9db7, type: 2}
-  - {fileID: 11400000, guid: 7ed8a5489391fae45915954485275255, type: 2}
-  - {fileID: -7124046721838649638, guid: fd4dcfbca956d9d49a122de5a6cd298b, type: 2}
-  - {fileID: 4800000, guid: c9f956787b1d945e7b36e0516201fc76, type: 3}
-  - {fileID: 4800000, guid: 0945859e5a1034c2cb6dce53cb4fb899, type: 3}
+  preloadedAssets: []
   metroInputSource: 0
   wsaTransparentSwapchain: 0
   m_HolographicPauseOnTrackingLoss: 1
@@ -981,7 +976,7 @@ PlayerSettings:
   stripBuiltinResources: 0
   minigameMTRendering: 0
   weixinMiniGameInvariantPosition: 0
-  activeInputHandler: 2
+  activeInputHandler: 1
   windowsGamepadBackendHint: 0
   cloudProjectId: 
   framebufferDepthMemorylessMode: 0
