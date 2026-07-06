@@ -1,0 +1,39 @@
+﻿Mixamo animation setup report
+
+Idle:
+  Path: Assets/Avatar/Animations/Mixamo/Idle.fbx
+  Rig: Humanoid
+  Avatar Definition: Copy From Other Avatar (Ch08_nonPBRAvatar)
+  Loop Time: True
+  Root Rotation / Position Y / Position XZ: Bake Into Pose
+
+Waving:
+  Path: Assets/Avatar/Animations/Mixamo/Waving.fbx
+  Rig: Humanoid
+  Avatar Definition: Copy From Other Avatar (Ch08_nonPBRAvatar)
+  Loop Time: False
+  Root Rotation / Position Y / Position XZ: Bake Into Pose
+
+Talking:
+  Path: Assets/Avatar/Animations/Mixamo/Talking.fbx
+  Rig: Humanoid
+  Avatar Definition: Copy From Other Avatar (Ch08_nonPBRAvatar)
+  Loop Time: True
+  Root Rotation / Position Y / Position XZ: Bake Into Pose
+
+Animator Controller:
+  Path: Assets/Avatar/Animations/Controllers/AvatarAnimatorController.controller
+  States: Idle, Wave, Talking
+  Default State: Idle
+  Parameters: Trigger Wave, Bool IsTalking
+  Any State -> Wave: Has Exit Time false, Duration 0.10, Condition Wave
+  Idle -> Talking: Has Exit Time false, Duration 0.15, Condition IsTalking true
+  Talking -> Idle: Has Exit Time false, Duration 0.15, Condition IsTalking false
+  Wave -> Idle: Has Exit Time true, Exit Time 0.95, Duration 0.15, Conditions none
+
+Avatar Prefab:
+  Path: Assets/Avatar/Prefabs/AvatarPrefab.prefab
+  Animator: configured on prefab root
+  AvatarController: configured on prefab root
+  Apply Root Motion: false
+

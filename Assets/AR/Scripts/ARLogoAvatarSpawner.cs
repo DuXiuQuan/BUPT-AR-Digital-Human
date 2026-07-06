@@ -128,8 +128,27 @@ public class ARLogoAvatarSpawner : MonoBehaviour
         avatar.name = $"{avatarPrefab.name}_{targetImageName}";
         spawnedAvatars.Add(trackedImage.trackableId, avatar);
         SetDebugMessage($"Created avatar for {targetImageName}.");
+        PlayInitialWave(avatar);
 
         return avatar;
+    }
+
+    private void PlayInitialWave(GameObject avatar)
+    {
+        AvatarController avatarController = avatar.GetComponent<AvatarController>();
+        if (avatarController == null)
+        {
+            avatarController = avatar.GetComponentInChildren<AvatarController>(true);
+        }
+
+        if (avatarController == null)
+        {
+            Debug.LogWarning("ARLogoAvatarSpawner: AvatarController not found on spawned avatar. Initial wave skipped.");
+            return;
+        }
+
+        avatarController.PlayWave();
+        Debug.Log("ARLogoAvatarSpawner: Initial wave requested.");
     }
 
     private void UpdateAvatarTransform(GameObject avatar, Transform trackedImageTransform)

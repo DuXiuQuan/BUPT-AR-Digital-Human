@@ -9,6 +9,8 @@ GameObject:
   serializedVersion: 7
   m_Component:
   - component: {fileID: 2426839825417794469}
+  - component: {fileID: 3069971121237594474}
+  - component: {fileID: 5665941207187874330}
   m_Layer: 0
   m_HasEditorInfo: 1
   m_Name: AvatarPrefab
@@ -27,12 +29,50 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.6, y: 0.6, z: 0.6}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 4788170717843986964}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!95 &3069971121237594474
+Animator:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1588524308147906143}
+  m_Enabled: 1
+  m_Avatar: {fileID: 9000000, guid: 9ad7c5377fe1c1646af1c6e1a4a34dc0, type: 3}
+  m_Controller: {fileID: 9100000, guid: 2b32f99b15abeb744a26e1d4234844b0, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_UpdateFrequencyMode: 0
+  m_UpdateFrequency: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &5665941207187874330
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1588524308147906143}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2d8fd25fb0dde934b84154f74a6d8862, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  animator: {fileID: 3069971121237594474}
+  waveTriggerName: Wave
+  talkingBoolName: IsTalking
 --- !u!1001 &5041857415846952447
 PrefabInstance:
   m_ObjectHideFlags: 0

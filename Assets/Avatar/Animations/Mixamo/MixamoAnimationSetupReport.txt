@@ -1,0 +1,27 @@
+﻿Mixamo animation setup report
+
+Waving:
+  Path: Assets/Avatar/Animations/Mixamo/Waving.fbx
+  Rig: Humanoid
+  Avatar Definition: Copy From Other Avatar (Ch08_nonPBRAvatar)
+  Loop Time: False
+  Root Rotation / Position Y / Position XZ: Bake Into Pose
+
+Talking:
+  Path: Assets/Avatar/Animations/Mixamo/Talking.fbx
+  Rig: Humanoid
+  Avatar Definition: Copy From Other Avatar (Ch08_nonPBRAvatar)
+  Loop Time: True
+  Root Rotation / Position Y / Position XZ: Bake Into Pose
+
+Animator Controller:
+  Path: Assets/Avatar/Animations/Controllers/AvatarAnimator.controller
+  Default State: Waving
+  Parameter: IsTalking
+  Any State -> Talking when IsTalking = true
+
+Avatar Prefab:
+  Path: Assets/Avatar/Prefabs/AvatarPrefab.prefab
+  Animator: configured on prefab root
+  Apply Root Motion: false
+

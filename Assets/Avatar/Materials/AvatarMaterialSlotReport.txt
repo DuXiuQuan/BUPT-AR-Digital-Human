@@ -1,0 +1,54 @@
+﻿Avatar material slot report
+Prefab: Assets/Avatar/Prefabs/AvatarPrefab.prefab
+
+Renderer count: 7
+
+Renderer: AvatarPrefab/Ch08_nonPBR/Ch08_Beard
+  Type: SkinnedMeshRenderer
+  Mesh: Ch08_Beard
+  SubMesh Count: 1
+  Material Slot Count: 1
+    Slot 0: Ch08_hair
+
+Renderer: AvatarPrefab/Ch08_nonPBR/Ch08_Body
+  Type: SkinnedMeshRenderer
+  Mesh: Ch08_Body
+  SubMesh Count: 1
+  Material Slot Count: 1
+    Slot 0: Ch08_body
+
+Renderer: AvatarPrefab/Ch08_nonPBR/Ch08_Eyelashes
+  Type: SkinnedMeshRenderer
+  Mesh: Ch08_Eyelashes
+  SubMesh Count: 1
+  Material Slot Count: 1
+    Slot 0: Ch08_hair
+
+Renderer: AvatarPrefab/Ch08_nonPBR/Ch08_Hair
+  Type: SkinnedMeshRenderer
+  Mesh: Ch08_Hair
+  SubMesh Count: 1
+  Material Slot Count: 1
+    Slot 0: Ch08_hair
+
+Renderer: AvatarPrefab/Ch08_nonPBR/Ch08_Hoodie
+  Type: SkinnedMeshRenderer
+  Mesh: Ch08_Hoodie
+  SubMesh Count: 1
+  Material Slot Count: 1
+    Slot 0: Ch08_body1
+
+Renderer: AvatarPrefab/Ch08_nonPBR/Ch08_Pants
+  Type: SkinnedMeshRenderer
+  Mesh: Ch08_Pants
+  SubMesh Count: 1
+  Material Slot Count: 1
+    Slot 0: Ch08_body1
+
+Renderer: AvatarPrefab/Ch08_nonPBR/Ch08_Sneakers
+  Type: SkinnedMeshRenderer
+  Mesh: Ch08_Sneakers
+  SubMesh Count: 1
+  Material Slot Count: 1
+    Slot 0: Ch08_body1
+
