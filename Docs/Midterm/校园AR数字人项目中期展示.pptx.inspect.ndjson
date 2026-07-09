@@ -1,0 +1,155 @@
+{"kind":"deck","id":"pr/p147oq","name":"Deck"}
+{"kind":"layout","layoutId":"a420761d-5ff3-480d-993d-b93e12d449e1","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"7fa4c05d-7693-4f85-b6cd-750abbb3e3c1","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/5crtqh","slide":1,"title":"校园 AR 数字人","textShapes":7}
+{"kind":"textbox","id":"sh/v6psfil0","slide":1,"text":"校园 AR 数字人","textPreview":"校园 AR 数字人","textChars":9,"textLines":1,"bbox":[72,112,820,96]}
+{"kind":"textbox","id":"sh/knih4byh","slide":1,"text":"扫描北邮校徽，生成可文字/语音互动的数字人助手","textPreview":"扫描北邮校徽，生成可文字/语音互动的数字人助手","textChars":23,"textLines":1,"bbox":[76,232,860,48]}
+{"kind":"textbox","id":"sh/d8bat47y","slide":1,"text":"AR\n识别","textPreview":"AR | 识别","textChars":5,"textLines":2,"bbox":[78,376,170,120]}
+{"kind":"textbox","id":"sh/29gr2p8n","slide":1,"text":"数字人\n动作","textPreview":"数字人 | 动作","textChars":6,"textLines":2,"bbox":[290,376,170,120]}
+{"kind":"textbox","id":"sh/vu9knih4","slide":1,"text":"文本\n问答","textPreview":"文本 | 问答","textChars":5,"textLines":2,"bbox":[502,376,170,120]}
+{"kind":"textbox","id":"sh/kf6dcbul","slide":1,"text":"语音\n交互","textPreview":"语音 | 交互","textChars":5,"textLines":2,"bbox":[714,376,170,120]}
+{"kind":"textbox","id":"sh/d0z61032","slide":1,"text":"小学期中期展示","textPreview":"小学期中期展示","textChars":7,"textLines":1,"bbox":[950,580,250,34]}
+{"kind":"notes","id":"nt/5crtqh","slide":1,"text":""}
+{"kind":"slide","id":"sl/ai1pdu","slide":2,"title":"BUPT AR Digital Human","textShapes":9}
+{"kind":"textbox","id":"sh/itgfmlkj","slide":2,"text":"BUPT AR Digital Human","textPreview":"BUPT AR Digital Human","textChars":21,"textLines":1,"bbox":[72,42,360,28]}
+{"kind":"textbox","id":"sh/pkzupwb2","slide":2,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[1138,42,70,28]}
+{"kind":"textbox","id":"sh/0z61032l","slide":2,"text":"项目目标不是静态展示，而是跑通一次真实互动","textPreview":"项目目标不是静态展示，而是跑通一次真实互动","textChars":21,"textLines":1,"bbox":[72,92,980,58]}
+{"kind":"shape","id":"sh/72x4nap4","slide":2,"bbox":[72,162,1136,2]}
+{"kind":"textbox","id":"sh/ih4byhgn","slide":2,"text":"扫描 BUPTLogo","textPreview":"扫描 BUPTLogo","textChars":11,"textLines":1,"bbox":[92,240,220,96]}
+{"kind":"textbox","id":"sh/p8nqxs72","slide":2,"text":"↓","textPreview":"↓","textChars":1,"textLines":1,"bbox":[184,352,40,40]}
+{"kind":"textbox","id":"sh/0nuxc3yl","slide":2,"text":"生成 AvatarPrefab","textPreview":"生成 AvatarPrefab","textChars":15,"textLines":1,"bbox":[92,408,220,96]}
+{"kind":"textbox","id":"sh/7y1kre1w","slide":2,"text":"用户看到的是一个可互动的校园助手，而不是一个摆在相机画面里的模型。","textPreview":"用户看到的是一个可互动的校园助手，而不是一个摆在相机画面里的模型。","textChars":33,"textLines":1,"bbox":[400,236,700,74]}
+{"kind":"textbox","id":"sh/ed8v6psf","slide":2,"text":"• AR 识别负责把数字人放到真实空间中的校徽位置\n• 动作系统负责让数字人有出现感和回应感\n• 后端负责隔离密钥并统一调用 DeepSeek 与火山语音能力\n• 当前已完成文字输入、语音输出和按住说话的闭环","textPreview":"• AR 识别负责把数字人放到真实空间中的校徽位置 | • 动作系统负责让数字人有出现感和回应感 | • 后端负责隔离密钥并统一调用 DeepSeek 与火山语音能力 | • 当前已完成文字输入、语音输出和按住说话的闭环","textChars":104,"textLines":4,"bbox":[404,340,700,210]}
+{"kind":"shape","id":"sh/8v6psfil","slide":2,"bbox":[72,650,1136,2]}
+{"kind":"textbox","id":"sh/xczed8v6","slide":2,"text":"中期展示 | Unity AR Foundation + TypeScript Backend","textPreview":"中期展示 | Unity AR Foundation + TypeScript Backend","textChars":47,"textLines":1,"bbox":[72,664,780,28]}
+{"kind":"notes","id":"nt/ai1pdu","slide":2,"text":""}
+{"kind":"slide","id":"sl/z33068","slide":3,"title":"BUPT AR Digital Human","textShapes":19}
+{"kind":"textbox","id":"sh/wjudg7ad","slide":3,"text":"BUPT AR Digital Human","textPreview":"BUPT AR Digital Human","textChars":21,"textLines":1,"bbox":[72,42,360,28]}
+{"kind":"textbox","id":"sh/7y1kre1w","slide":3,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[1138,42,70,28]}
+{"kind":"textbox","id":"sh/ed8v6psf","slide":3,"text":"当前版本已经形成四条可演示链路","textPreview":"当前版本已经形成四条可演示链路","textChars":15,"textLines":1,"bbox":[72,92,980,58]}
+{"kind":"shape","id":"sh/pwb2hwfy","slide":3,"bbox":[72,162,1136,2]}
+{"kind":"textbox","id":"sh/0bi9s36h","slide":3,"text":"模块","textPreview":"模块","textChars":2,"textLines":1,"bbox":[92,218,202,48]}
+{"kind":"textbox","id":"sh/7qpg3ex0","slide":3,"text":"最小闭环","textPreview":"最小闭环","textChars":4,"textLines":1,"bbox":[302,218,552,48]}
+{"kind":"textbox","id":"sh/i5sneloj","slide":3,"text":"状态","textPreview":"状态","textChars":2,"textLines":1,"bbox":[862,218,202,48]}
+{"kind":"textbox","id":"sh/pkzupwb2","slide":3,"text":"AR 识别","textPreview":"AR 识别","textChars":5,"textLines":1,"bbox":[92,276,202,58]}
+{"kind":"textbox","id":"sh/0z61032l","slide":3,"text":"BUPTLogo → 数字人生成","textPreview":"BUPTLogo → 数字人生成","textChars":16,"textLines":1,"bbox":[302,276,552,58]}
+{"kind":"textbox","id":"sh/qpg3ex0n","slide":3,"text":"已跑通","textPreview":"已跑通","textChars":3,"textLines":1,"bbox":[862,276,202,58]}
+{"kind":"textbox","id":"sh/fa9w3m94","slide":3,"text":"动作系统","textPreview":"动作系统","textChars":4,"textLines":1,"bbox":[92,348,202,58]}
+{"kind":"textbox","id":"sh/8v6psfil","slide":3,"text":"Idle / Wave / Talking","textPreview":"Idle / Wave / Talking","textChars":21,"textLines":1,"bbox":[302,348,552,58]}
+{"kind":"textbox","id":"sh/xczed8v6","slide":3,"text":"已跑通","textPreview":"已跑通","textChars":3,"textLines":1,"bbox":[862,348,202,58]}
+{"kind":"textbox","id":"sh/qd4vmtwr","slide":3,"text":"文本问答","textPreview":"文本问答","textChars":4,"textLines":1,"bbox":[92,420,202,58]}
+{"kind":"textbox","id":"sh/fyxobm58","slide":3,"text":"Unity → /chat-tts → 语音播放","textPreview":"Unity → /chat-tts → 语音播放","textChars":24,"textLines":1,"bbox":[302,420,552,58]}
+{"kind":"textbox","id":"sh/8jqh0fep","slide":3,"text":"已跑通","textPreview":"已跑通","textChars":3,"textLines":1,"bbox":[862,420,202,58]}
+{"kind":"textbox","id":"sh/x4nap4r6","slide":3,"text":"语音输入","textPreview":"语音输入","textChars":4,"textLines":1,"bbox":[92,492,202,58]}
+{"kind":"textbox","id":"sh/q1orytsv","slide":3,"text":"按住说话 → /voice-chat → 回复音频","textPreview":"按住说话 → /voice-chat → 回复音频","textChars":25,"textLines":1,"bbox":[302,492,552,58]}
+{"kind":"textbox","id":"sh/fmlkjm1c","slide":3,"text":"已接入","textPreview":"已接入","textChars":3,"textLines":1,"bbox":[862,492,202,58]}
+{"kind":"shape","id":"sh/r2p8nqxs","slide":3,"bbox":[72,650,1136,2]}
+{"kind":"textbox","id":"sh/2hwfyxob","slide":3,"text":"中期展示 | Unity AR Foundation + TypeScript Backend","textPreview":"中期展示 | Unity AR Foundation + TypeScript Backend","textChars":47,"textLines":1,"bbox":[72,664,780,28]}
+{"kind":"notes","id":"nt/z33068","slide":3,"text":""}
+{"kind":"slide","id":"sl/e0hp26","slide":4,"title":"BUPT AR Digital Human","textShapes":10}
+{"kind":"textbox","id":"sh/dg7adsji","slide":4,"text":"BUPT AR Digital Human","textPreview":"BUPT AR Digital Human","textChars":21,"textLines":1,"bbox":[72,42,360,28]}
+{"kind":"textbox","id":"sh/6tovahoz","slide":4,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[1138,42,70,28]}
+{"kind":"textbox","id":"sh/vahoza1g","slide":4,"text":"系统分成客户端、后端和第三方服务三层","textPreview":"系统分成客户端、后端和第三方服务三层","textChars":18,"textLines":1,"bbox":[72,92,980,58]}
+{"kind":"shape","id":"sh/onyd0z61","slide":4,"bbox":[72,162,1136,2]}
+{"kind":"textbox","id":"sh/d8v6psfi","slide":4,"text":"Unity / 团结引擎客户端\nAR Foundation\nChatUI / VoiceChatClient\nAvatarController","textPreview":"Unity / 团结引擎客户端 | AR Foundation | ChatUI / VoiceChatClient | AvatarController","textChars":71,"textLines":4,"bbox":[86,230,300,214]}
+{"kind":"textbox","id":"sh/6hcrmhk3","slide":4,"text":"HTTP / multipart\n下载 audioUrl","textPreview":"HTTP / multipart | 下载 audioUrl","textChars":28,"textLines":2,"bbox":[418,286,160,88]}
+{"kind":"textbox","id":"sh/z25kb6xk","slide":4,"text":"TypeScript + Express 后端\n/chat\n/chat-tts\n/voice-chat","textPreview":"TypeScript + Express 后端 | /chat | /chat-tts | /voice-chat","textChars":51,"textLines":4,"bbox":[604,230,300,214]}
+{"kind":"textbox","id":"sh/oj2t83it","slide":4,"text":"密钥只在 .env\n统一错误处理","textPreview":"密钥只在 .env | 统一错误处理","textChars":16,"textLines":2,"bbox":[930,286,160,88]}
+{"kind":"textbox","id":"sh/d4vmtwra","slide":4,"text":"DeepSeek\n火山 TTS\n火山 ASR","textPreview":"DeepSeek | 火山 TTS | 火山 ASR","textChars":22,"textLines":3,"bbox":[980,230,210,214]}
+{"kind":"textbox","id":"sh/h4byhgn2","slide":4,"text":"设计重点：Unity 不直接保存 API Key，后端承担 AI 服务编排。","textPreview":"设计重点：Unity 不直接保存 API Key，后端承担 AI 服务编排。","textChars":38,"textLines":1,"bbox":[124,522,1000,42]}
+{"kind":"shape","id":"sh/sji5snel","slide":4,"bbox":[72,650,1136,2]}
+{"kind":"textbox","id":"sh/3ylc7u54","slide":4,"text":"中期展示 | Unity AR Foundation + TypeScript Backend","textPreview":"中期展示 | Unity AR Foundation + TypeScript Backend","textChars":47,"textLines":1,"bbox":[72,664,780,28]}
+{"kind":"notes","id":"nt/e0hp26","slide":4,"text":""}
+{"kind":"slide","id":"sl/zup3sn","slide":5,"title":"BUPT AR Digital Human","textShapes":13}
+{"kind":"textbox","id":"sh/5wjudg7a","slide":5,"text":"BUPT AR Digital Human","textPreview":"BUPT AR Digital Human","textChars":21,"textLines":1,"bbox":[72,42,360,28]}
+{"kind":"textbox","id":"sh/y90je9cv","slide":5,"text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[1138,42,70,28]}
+{"kind":"textbox","id":"sh/nuxc3ylc","slide":5,"text":"Unity 端按职责拆成四类脚本","textPreview":"Unity 端按职责拆成四类脚本","textChars":16,"textLines":1,"bbox":[72,92,980,58]}
+{"kind":"shape","id":"sh/gn29gr2p","slide":5,"bbox":[72,162,1136,2]}
+{"kind":"textbox","id":"sh/58z25kb6","slide":5,"text":"AR 识别生成","textPreview":"AR 识别生成","textChars":7,"textLines":1,"bbox":[88,228,242,66]}
+{"kind":"textbox","id":"sh/yhgn29gr","slide":5,"text":"ARLogoAvatarSpawner\nARLogoTestSpawner\nMockARAvatarPreview","textPreview":"ARLogoAvatarSpawner | ARLogoTestSpawner | MockARAvatarPreview","textChars":57,"textLines":3,"bbox":[88,310,242,172]}
+{"kind":"textbox","id":"sh/n29gr2p8","slide":5,"text":"数字人控制","textPreview":"数字人控制","textChars":5,"textLines":1,"bbox":[374,228,242,66]}
+{"kind":"textbox","id":"sh/czed8v6p","slide":5,"text":"AvatarController\nAvatarAnimatorController\nMixamo Idle/Wave/Talking","textPreview":"AvatarController | AvatarAnimatorController | Mixamo Idle/Wave/Talking","textChars":66,"textLines":3,"bbox":[374,310,242,172]}
+{"kind":"textbox","id":"sh/5kb6xkf6","slide":5,"text":"聊天 UI","textPreview":"聊天 UI","textChars":5,"textLines":1,"bbox":[660,228,242,66]}
+{"kind":"textbox","id":"sh/x4nap4r6","slide":5,"text":"ChatUI\nChatClient\nTextMeshPro 中文字体","textPreview":"ChatUI | ChatClient | TextMeshPro 中文字体","textChars":34,"textLines":3,"bbox":[660,310,242,172]}
+{"kind":"textbox","id":"sh/8jqh0fep","slide":5,"text":"语音输入","textPreview":"语音输入","textChars":4,"textLines":1,"bbox":[946,228,242,66]}
+{"kind":"textbox","id":"sh/fyxobm58","slide":5,"text":"VoiceChatClient\nWavUtility\nMicrophone API","textPreview":"VoiceChatClient | WavUtility | Microphone API","textChars":41,"textLines":3,"bbox":[946,310,242,172]}
+{"kind":"textbox","id":"sh/qd4vmtwr","slide":5,"text":"核心原则：聊天系统不直接操作 Animator，所有动作都通过 AvatarController 统一调用。","textPreview":"核心原则：聊天系统不直接操作 Animator，所有动作都通过 AvatarController 统一调用。","textChars":54,"textLines":1,"bbox":[120,548,1040,44]}
+{"kind":"shape","id":"sh/xczed8v6","slide":5,"bbox":[72,650,1136,2]}
+{"kind":"textbox","id":"sh/8v6psfil","slide":5,"text":"中期展示 | Unity AR Foundation + TypeScript Backend","textPreview":"中期展示 | Unity AR Foundation + TypeScript Backend","textChars":47,"textLines":1,"bbox":[72,664,780,28]}
+{"kind":"notes","id":"nt/zup3sn","slide":5,"text":""}
+{"kind":"slide","id":"sl/y556fx","slide":6,"title":"BUPT AR Digital Human","textShapes":8}
+{"kind":"textbox","id":"sh/r2p8nqxs","slide":6,"text":"BUPT AR Digital Human","textPreview":"BUPT AR Digital Human","textChars":21,"textLines":1,"bbox":[72,42,360,28]}
+{"kind":"textbox","id":"sh/kjm1cfa9","slide":6,"text":"06","textPreview":"06","textChars":2,"textLines":1,"bbox":[1138,42,70,28]}
+{"kind":"textbox","id":"sh/94fu18jq","slide":6,"text":"三个后端接口逐级扩展能力","textPreview":"三个后端接口逐级扩展能力","textChars":12,"textLines":1,"bbox":[72,92,980,58]}
+{"kind":"shape","id":"sh/2p8nqxs7","slide":6,"bbox":[72,162,1136,2]}
+{"kind":"textbox","id":"sh/ra5gbq1o","slide":6,"text":"POST /chat\n文本 → reply/action","textPreview":"POST /chat | 文本 → reply/action","textChars":28,"textLines":2,"bbox":[120,228,300,120]}
+{"kind":"textbox","id":"sh/gvy90je9","slide":6,"text":"POST /chat-tts\n文本 → reply/action/audioUrl","textPreview":"POST /chat-tts | 文本 → reply/action/audioUrl","textChars":41,"textLines":2,"bbox":[490,228,300,120]}
+{"kind":"textbox","id":"sh/9gr2p8nq","slide":6,"text":"POST /voice-chat\n录音 → recognizedText/reply/action/audioUrl","textPreview":"POST /voice-chat | 录音 → recognizedText/reply/action/audioUrl","textChars":58,"textLines":2,"bbox":[860,228,300,120]}
+{"kind":"textbox","id":"sh/2t83itgf","slide":6,"text":"• zod 校验请求和模型返回结构\n• dotenv 读取 DeepSeek 与火山 Key\n• public/audio 保存 TTS mp3\n• uploads/voice 临时保存语音输入文件\n• ASR 失败、TTS 失败和模型输出异常都有清晰错误路径","textPreview":"• zod 校验请求和模型返回结构 | • dotenv 读取 DeepSeek 与火山 Key | • public/audio 保存 TTS mp3 | • uploads/voice 临时保存语音输入文件 | • ASR 失败、TTS 失败和模型输出异常都有清晰错误路径","textChars":130,"textLines":5,"bbox":[180,418,920,160]}
+{"kind":"shape","id":"sh/re1w7mp0","slide":6,"bbox":[72,650,1136,2]}
+{"kind":"textbox","id":"sh/bulwval8","slide":6,"text":"中期展示 | Unity AR Foundation + TypeScript Backend","textPreview":"中期展示 | Unity AR Foundation + TypeScript Backend","textChars":47,"textLines":1,"bbox":[72,664,780,28]}
+{"kind":"notes","id":"nt/y556fx","slide":6,"text":""}
+{"kind":"slide","id":"sl/tfvze5","slide":7,"title":"BUPT AR Digital Human","textShapes":11}
+{"kind":"textbox","id":"sh/u9knih4b","slide":7,"text":"BUPT AR Digital Human","textPreview":"BUPT AR Digital Human","textChars":21,"textLines":1,"bbox":[72,42,360,28]}
+{"kind":"textbox","id":"sh/1032lszq","slide":7,"text":"07","textPreview":"07","textChars":2,"textLines":1,"bbox":[1138,42,70,28]}
+{"kind":"textbox","id":"sh/cfa9w3m9","slide":7,"text":"动作系统保持最小但可复用","textPreview":"动作系统保持最小但可复用","textChars":12,"textLines":1,"bbox":[72,92,980,58]}
+{"kind":"shape","id":"sh/jm1cfa9w","slide":7,"bbox":[72,162,1136,2]}
+{"kind":"textbox","id":"sh/u18jqh0f","slide":7,"text":"Wave Trigger","textPreview":"Wave Trigger","textChars":12,"textLines":1,"bbox":[114,238,240,88]}
+{"kind":"textbox","id":"sh/1orytsvu","slide":7,"text":"扫描生成后只播放一次","textPreview":"扫描生成后只播放一次","textChars":10,"textLines":1,"bbox":[114,348,240,60]}
+{"kind":"textbox","id":"sh/c7u54zid","slide":7,"text":"IsTalking Bool","textPreview":"IsTalking Bool","textChars":14,"textLines":1,"bbox":[520,238,240,88]}
+{"kind":"textbox","id":"sh/nap4r65w","slide":7,"text":"有语音播放时循环 Talking","textPreview":"有语音播放时循环 Talking","textChars":16,"textLines":1,"bbox":[520,348,240,60]}
+{"kind":"textbox","id":"sh/upwb2hwf","slide":7,"text":"ResetToIdle","textPreview":"ResetToIdle","textChars":11,"textLines":1,"bbox":[926,238,240,88]}
+{"kind":"textbox","id":"sh/orytsvu9","slide":7,"text":"播放结束或出错后回 Idle","textPreview":"播放结束或出错后回 Idle","textChars":14,"textLines":1,"bbox":[926,348,240,60]}
+{"kind":"textbox","id":"sh/hcrmhk3q","slide":7,"text":"这个接口设计让未来 ChatUI、VoiceChatClient 或其他模块都不需要知道 Animator 的内部参数。","textPreview":"这个接口设计让未来 ChatUI、VoiceChatClient 或其他模块都不需要知道 Animator 的内部参数。","textChars":60,"textLines":1,"bbox":[130,500,1020,56]}
+{"kind":"shape","id":"sh/al87ed8b","slide":7,"bbox":[72,650,1136,2]}
+{"kind":"textbox","id":"sh/z61032ls","slide":7,"text":"中期展示 | Unity AR Foundation + TypeScript Backend","textPreview":"中期展示 | Unity AR Foundation + TypeScript Backend","textChars":47,"textLines":1,"bbox":[72,664,780,28]}
+{"kind":"notes","id":"nt/tfvze5","slide":7,"text":""}
+{"kind":"slide","id":"sl/znycj0","slide":8,"title":"BUPT AR Digital Human","textShapes":16}
+{"kind":"textbox","id":"sh/0rqd4vmt","slide":8,"text":"BUPT AR Digital Human","textPreview":"BUPT AR Digital Human","textChars":21,"textLines":1,"bbox":[72,42,360,28]}
+{"kind":"textbox","id":"sh/b6xkf6dc","slide":8,"text":"08","textPreview":"08","textChars":2,"textLines":1,"bbox":[1138,42,70,28]}
+{"kind":"textbox","id":"sh/il0rqd4v","slide":8,"text":"语音链路当前是半双工，适合中期演示","textPreview":"语音链路当前是半双工，适合中期演示","textChars":17,"textLines":1,"bbox":[72,92,980,58]}
+{"kind":"shape","id":"sh/t47y1kre","slide":8,"bbox":[72,162,1136,2]}
+{"kind":"textbox","id":"sh/0je9cvix","slide":8,"text":"按住说话","textPreview":"按住说话","textChars":4,"textLines":1,"bbox":[78,254,152,82]}
+{"kind":"textbox","id":"sh/byhgn29g","slide":8,"text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[232,278,40,38]}
+{"kind":"textbox","id":"sh/idonyd0z","slide":8,"text":"WAV 上传","textPreview":"WAV 上传","textChars":6,"textLines":1,"bbox":[274,254,152,82]}
+{"kind":"textbox","id":"sh/p0bi9s36","slide":8,"text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[428,278,40,38]}
+{"kind":"textbox","id":"sh/0fepkzup","slide":8,"text":"火山 ASR","textPreview":"火山 ASR","textChars":6,"textLines":1,"bbox":[470,254,152,82]}
+{"kind":"textbox","id":"sh/itgfmlkj","slide":8,"text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[624,278,40,38]}
+{"kind":"textbox","id":"sh/7ed8bat4","slide":8,"text":"DeepSeek","textPreview":"DeepSeek","textChars":8,"textLines":1,"bbox":[666,254,152,82]}
+{"kind":"textbox","id":"sh/0z61032l","slide":8,"text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[820,278,40,38]}
+{"kind":"textbox","id":"sh/pkzupwb2","slide":8,"text":"火山 TTS","textPreview":"火山 TTS","textChars":6,"textLines":1,"bbox":[862,254,152,82]}
+{"kind":"textbox","id":"sh/ih4byhgn","slide":8,"text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[1016,278,40,38]}
+{"kind":"textbox","id":"sh/72x4nap4","slide":8,"text":"Unity 播放","textPreview":"Unity 播放","textChars":8,"textLines":1,"bbox":[1058,254,152,82]}
+{"kind":"textbox","id":"sh/0nuxc3yl","slide":8,"text":"• 优点：实现简单、调试清楚，和当前 Express 后端兼容\n• 限制：需要等录音结束、ASR 完成、TTS 合成后才能播放\n• 如果追求 100ms 级反馈，后续需要 WebSocket + 流式 ASR/LLM/TTS","textPreview":"• 优点：实现简单、调试清楚，和当前 Express 后端兼容 | • 限制：需要等录音结束、ASR 完成、TTS 合成后才能播放 | • 如果追求 100ms 级反馈，后续需要 WebSocket + 流式 ASR/LLM/TTS","textChars":112,"textLines":3,"bbox":[154,440,970,128]}
+{"kind":"shape","id":"sh/p8nqxs72","slide":8,"bbox":[72,650,1136,2]}
+{"kind":"textbox","id":"sh/ed8v6psf","slide":8,"text":"中期展示 | Unity AR Foundation + TypeScript Backend","textPreview":"中期展示 | Unity AR Foundation + TypeScript Backend","textChars":47,"textLines":1,"bbox":[72,664,780,28]}
+{"kind":"notes","id":"nt/znycj0","slide":8,"text":""}
+{"kind":"slide","id":"sl/zaivaq","slide":9,"title":"BUPT AR Digital Human","textShapes":12}
+{"kind":"textbox","id":"sh/a1gvy90j","slide":9,"text":"BUPT AR Digital Human","textPreview":"BUPT AR Digital Human","textChars":21,"textLines":1,"bbox":[72,42,360,28]}
+{"kind":"textbox","id":"sh/hoza1gvy","slide":9,"text":"09","textPreview":"09","textChars":2,"textLines":1,"bbox":[1138,42,70,28]}
+{"kind":"textbox","id":"sh/s36hcrmh","slide":9,"text":"当前风险主要来自移动端网络和公网回调","textPreview":"当前风险主要来自移动端网络和公网回调","textChars":18,"textLines":1,"bbox":[72,92,980,58]}
+{"kind":"shape","id":"sh/za1gvy90","slide":9,"bbox":[72,162,1136,2]}
+{"kind":"textbox","id":"sh/ap4r65wj","slide":9,"text":"公网地址","textPreview":"公网地址","textChars":4,"textLines":1,"bbox":[104,210,220,66]}
+{"kind":"textbox","id":"sh/hgn29gr2","slide":9,"text":"火山 ASR 需要访问上传音频 URL，localhost 和局域网 IP 不够。","textPreview":"火山 ASR 需要访问上传音频 URL，localhost 和局域网 IP 不够。","textChars":41,"textLines":1,"bbox":[360,220,780,56]}
+{"kind":"textbox","id":"sh/svu9knih","slide":9,"text":"移动端权限","textPreview":"移动端权限","textChars":5,"textLines":1,"bbox":[104,306,220,66]}
+{"kind":"textbox","id":"sh/3ylc7u54","slide":9,"text":"Android 需要麦克风权限，网络请求要用电脑局域网 IP 或正式域名。","textPreview":"Android 需要麦克风权限，网络请求要用电脑局域网 IP 或正式域名。","textChars":37,"textLines":1,"bbox":[360,316,780,56]}
+{"kind":"textbox","id":"sh/adsji5sn","slide":9,"text":"模型稳定性","textPreview":"模型稳定性","textChars":5,"textLines":1,"bbox":[104,402,220,66]}
+{"kind":"textbox","id":"sh/w7mp0bi9","slide":9,"text":"DeepSeek 返回必须是 JSON，后端已做容错和 action 默认值。","textPreview":"DeepSeek 返回必须是 JSON，后端已做容错和 action 默认值。","textChars":39,"textLines":1,"bbox":[360,412,780,56]}
+{"kind":"textbox","id":"sh/psfil0rq","slide":9,"text":"演示节奏","textPreview":"演示节奏","textChars":4,"textLines":1,"bbox":[104,498,220,66]}
+{"kind":"textbox","id":"sh/e1w7mp0b","slide":9,"text":"语音链路不是实时流式，现场要预留识别和合成时间。","textPreview":"语音链路不是实时流式，现场要预留识别和合成时间。","textChars":24,"textLines":1,"bbox":[360,508,780,56]}
+{"kind":"shape","id":"sh/7mp0bi9s","slide":9,"bbox":[72,650,1136,2]}
+{"kind":"textbox","id":"sh/wval87ed","slide":9,"text":"中期展示 | Unity AR Foundation + TypeScript Backend","textPreview":"中期展示 | Unity AR Foundation + TypeScript Backend","textChars":47,"textLines":1,"bbox":[72,664,780,28]}
+{"kind":"notes","id":"nt/zaivaq","slide":9,"text":""}
+{"kind":"slide","id":"sl/rzd6ki","slide":10,"title":"BUPT AR Digital Human","textShapes":9}
+{"kind":"textbox","id":"sh/0bi9s36h","slide":10,"text":"BUPT AR Digital Human","textPreview":"BUPT AR Digital Human","textChars":21,"textLines":1,"bbox":[72,42,360,28]}
+{"kind":"textbox","id":"sh/7qpg3ex0","slide":10,"text":"10","textPreview":"10","textChars":2,"textLines":1,"bbox":[1138,42,70,28]}
+{"kind":"textbox","id":"sh/i5sneloj","slide":10,"text":"下一阶段从稳定演示走向真实校园助手","textPreview":"下一阶段从稳定演示走向真实校园助手","textChars":17,"textLines":1,"bbox":[72,92,980,58]}
+{"kind":"shape","id":"sh/p4r65wju","slide":10,"bbox":[72,162,1136,2]}
+{"kind":"textbox","id":"sh/wjudg7ad","slide":10,"text":"1\n稳定部署","textPreview":"1 | 稳定部署","textChars":6,"textLines":2,"bbox":[100,226,230,128]}
+{"kind":"textbox","id":"sh/7y1kre1w","slide":10,"text":"2\n校园知识库","textPreview":"2 | 校园知识库","textChars":7,"textLines":2,"bbox":[382,226,230,128]}
+{"kind":"textbox","id":"sh/ed8v6psf","slide":10,"text":"3\n动作和表情","textPreview":"3 | 动作和表情","textChars":7,"textLines":2,"bbox":[664,226,230,128]}
+{"kind":"textbox","id":"sh/p8nqxs72","slide":10,"text":"4\n流式语音","textPreview":"4 | 流式语音","textChars":6,"textLines":2,"bbox":[946,226,230,128]}
+{"kind":"textbox","id":"sh/0nuxc3yl","slide":10,"text":"• 固定公网服务或正式部署后端，减少演示前配置成本\n• 补充北邮校园问答资料，让回答更具体可信\n• 加入口型、表情或更自然的动作状态\n• 在当前半双工链路稳定后，再评估 WebSocket 实时语音","textPreview":"• 固定公网服务或正式部署后端，减少演示前配置成本 | • 补充北邮校园问答资料，让回答更具体可信 | • 加入口型、表情或更自然的动作状态 | • 在当前半双工链路稳定后，再评估 WebSocket 实时语音","textChars":99,"textLines":4,"bbox":[150,432,980,150]}
+{"kind":"shape","id":"sh/ih4byhgn","slide":10,"bbox":[72,650,1136,2]}
+{"kind":"textbox","id":"sh/72x4nap4","slide":10,"text":"下一步：先保证稳定，再提高真实感和低延迟体验","textPreview":"下一步：先保证稳定，再提高真实感和低延迟体验","textChars":22,"textLines":1,"bbox":[72,664,780,28]}
+{"kind":"notes","id":"nt/rzd6ki","slide":10,"text":""}

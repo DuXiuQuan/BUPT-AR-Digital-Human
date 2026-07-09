@@ -1,0 +1,285 @@
+{"kind":"deck","id":"pr/xzc5jk","name":"Deck"}
+{"kind":"layout","layoutId":"433a2d17-2746-46ea-9ee4-63579bd17c53","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"9cb3250e-1b67-4dc3-a631-40a686fe6d0c","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/6pcjbq","slide":1,"title":"北京邮电大学《综合实践课 II》","textShapes":9}
+{"kind":"shape","id":"sh/kb6xkf6d","slide":1,"bbox":[0,0,10,720]}
+{"kind":"shape","id":"sh/rqd4vmtw","slide":1,"bbox":[1110,34,98,10]}
+{"kind":"shape","id":"sh/25kb6xkf","slide":1,"bbox":[1162,54,46,10]}
+{"kind":"shape","id":"sh/9knih4by","slide":1,"bbox":[1194,88,30,30]}
+{"kind":"textbox","id":"sh/kzupwb2h","slide":1,"text":"北京邮电大学《综合实践课 II》","textPreview":"北京邮电大学《综合实践课 II》","textChars":16,"textLines":1,"bbox":[72,58,520,28]}
+{"kind":"textbox","id":"sh/re1w7mp0","slide":1,"text":"基于 Unity + AR Foundation 的\n北邮校徽识别数字人交互系统","textPreview":"基于 Unity + AR Foundation 的 | 北邮校徽识别数字人交互系统","textChars":40,"textLines":2,"bbox":[72,170,760,150]}
+{"kind":"textbox","id":"sh/2t83itgf","slide":1,"text":"扫描校徽，生成可交互校园数字人","textPreview":"扫描校徽，生成可交互校园数字人","textChars":15,"textLines":1,"bbox":[76,338,620,42]}
+{"kind":"shape","id":"sh/9gr2p8nq","slide":1,"bbox":[76,412,210,42]}
+{"kind":"textbox","id":"sh/gvy90je9","slide":1,"text":"AR 识别","textPreview":"AR 识别","textChars":5,"textLines":1,"bbox":[96,420,170,28]}
+{"kind":"shape","id":"sh/yd0z6103","slide":1,"bbox":[306,412,210,42]}
+{"kind":"textbox","id":"sh/rytsvu9k","slide":1,"text":"文本问答","textPreview":"文本问答","textChars":4,"textLines":1,"bbox":[326,420,170,28]}
+{"kind":"shape","id":"sh/gfmlkjm1","slide":1,"bbox":[536,412,210,42]}
+{"kind":"textbox","id":"sh/90je9cvi","slide":1,"text":"语音播报","textPreview":"语音播报","textChars":4,"textLines":1,"bbox":[556,420,170,28]}
+{"kind":"shape","id":"sh/y1kre1w7","slide":1,"bbox":[850,116,330,470]}
+{"kind":"textbox","id":"sh/rmhk3q5o","slide":1,"text":"项目效果截图","textPreview":"项目效果截图","textChars":6,"textLines":1,"bbox":[878,313,274,36]}
+{"kind":"textbox","id":"sh/g7adsji5","slide":1,"text":"替换为手机扫描北邮校徽后出现数字人的截图","textPreview":"替换为手机扫描北邮校徽后出现数字人的截图","textChars":20,"textLines":1,"bbox":[886,355,258,44]}
+{"kind":"textbox","id":"sh/9s36hcrm","slide":1,"text":"汇报人：Ju Zexi · 2026","textPreview":"汇报人：Ju Zexi · 2026","textChars":18,"textLines":1,"bbox":[76,630,420,26]}
+{"kind":"notes","id":"nt/6pcjbq","slide":1,"text":"开场先用一句话说明项目：这是一个把北邮校徽变成交互入口的 AR 数字人系统。手机扫描校徽后生成数字人，用户可以输入问题，数字人通过语音和动作进行回应。强调本次答辩重点展示已经跑通的识别、问答、语音播报和动作联动。控制在 30 秒内。"}
+{"kind":"slide","id":"sl/vmuumh","slide":2,"title":"综合实践课 II · 期末项目答辩","textShapes":12}
+{"kind":"shape","id":"sh/kb6xkf6d","slide":2,"bbox":[0,0,10,720]}
+{"kind":"shape","id":"sh/rqd4vmtw","slide":2,"bbox":[1110,34,98,10]}
+{"kind":"shape","id":"sh/25kb6xkf","slide":2,"bbox":[1162,54,46,10]}
+{"kind":"shape","id":"sh/9knih4by","slide":2,"bbox":[1194,88,30,30]}
+{"kind":"textbox","id":"sh/kzupwb2h","slide":2,"text":"综合实践课 II · 期末项目答辩","textPreview":"综合实践课 II · 期末项目答辩","textChars":17,"textLines":1,"bbox":[64,34,520,26]}
+{"kind":"textbox","id":"sh/re1w7mp0","slide":2,"text":"项目把校徽变成可交互入口","textPreview":"项目把校徽变成可交互入口","textChars":12,"textLines":1,"bbox":[64,72,900,62]}
+{"kind":"shape","id":"sh/2t83itgf","slide":2,"bbox":[64,142,92,5]}
+{"kind":"shape","id":"sh/9gr2p8nq","slide":2,"bbox":[162,142,42,5]}
+{"kind":"textbox","id":"sh/gvy90je9","slide":2,"text":"BUPT AR Digital Human","textPreview":"BUPT AR Digital Human","textChars":21,"textLines":1,"bbox":[64,678,360,22]}
+{"kind":"textbox","id":"sh/yd0z6103","slide":2,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[1160,676,56,24]}
+{"kind":"shape","id":"sh/rytsvu9k","slide":2,"bbox":[78,220,12,12]}
+{"kind":"textbox","id":"sh/gfmlkjm1","slide":2,"text":"扫描北邮校徽生成校园数字人","textPreview":"扫描北邮校徽生成校园数字人","textChars":13,"textLines":1,"bbox":[106,210,532,42]}
+{"kind":"shape","id":"sh/90je9cvi","slide":2,"bbox":[78,282,12,12]}
+{"kind":"textbox","id":"sh/y1kre1w7","slide":2,"text":"支持文本问答与语音播报","textPreview":"支持文本问答与语音播报","textChars":11,"textLines":1,"bbox":[106,272,532,42]}
+{"kind":"shape","id":"sh/rmhk3q5o","slide":2,"bbox":[78,344,12,12]}
+{"kind":"textbox","id":"sh/g7adsji5","slide":2,"text":"数字人具备挥手与说话动作","textPreview":"数字人具备挥手与说话动作","textChars":12,"textLines":1,"bbox":[106,334,532,42]}
+{"kind":"shape","id":"sh/9s36hcrm","slide":2,"bbox":[78,406,12,12]}
+{"kind":"textbox","id":"sh/yxobm58z","slide":2,"text":"面向校园导览与交互展示","textPreview":"面向校园导览与交互展示","textChars":11,"textLines":1,"bbox":[106,396,532,42]}
+{"kind":"shape","id":"sh/nih4byhg","slide":2,"bbox":[720,178,430,350]}
+{"kind":"textbox","id":"sh/3m94fu18","slide":2,"text":"真机 AR 效果","textPreview":"真机 AR 效果","textChars":8,"textLines":1,"bbox":[748,315,374,36]}
+{"kind":"textbox","id":"sh/a5gbq1or","slide":2,"text":"建议替换为：手机摄像头识别 BUPTLogo 并生成 AvatarPrefab 的截图","textPreview":"建议替换为：手机摄像头识别 BUPTLogo 并生成 AvatarPrefab 的截图","textChars":43,"textLines":1,"bbox":[756,357,358,44]}
+{"kind":"textbox","id":"sh/lszqtcj6","slide":2,"text":"核心闭环","textPreview":"核心闭环","textChars":4,"textLines":1,"bbox":[720,560,140,28]}
+{"kind":"textbox","id":"sh/s72x4nap","slide":2,"text":"识别校徽 → 生成数字人 → 输入问题 → 语音回答","textPreview":"识别校徽 → 生成数字人 → 输入问题 → 语音回答","textChars":26,"textLines":1,"bbox":[860,560,360,28]}
+{"kind":"notes","id":"nt/vmuumh","slide":2,"text":"这一页讲项目整体效果，不展开技术细节。重点让听众知道系统已经形成完整闭环：校徽识别、数字人出现、用户提问、后端生成回复、Unity 播放语音并驱动动作。可以指着右侧截图位说明现场演示时看到的画面。约 35 秒。 "}
+{"kind":"slide","id":"sl/vazxzn","slide":3,"title":"综合实践课 II · 期末项目答辩","textShapes":14}
+{"kind":"shape","id":"sh/re1w7mp0","slide":3,"bbox":[0,0,10,720]}
+{"kind":"shape","id":"sh/kzupwb2h","slide":3,"bbox":[1110,34,98,10]}
+{"kind":"shape","id":"sh/9knih4by","slide":3,"bbox":[1162,54,46,10]}
+{"kind":"shape","id":"sh/25kb6xkf","slide":3,"bbox":[1194,88,30,30]}
+{"kind":"textbox","id":"sh/rqd4vmtw","slide":3,"text":"综合实践课 II · 期末项目答辩","textPreview":"综合实践课 II · 期末项目答辩","textChars":17,"textLines":1,"bbox":[64,34,520,26]}
+{"kind":"textbox","id":"sh/kb6xkf6d","slide":3,"text":"目标是让校园信息展示更自然","textPreview":"目标是让校园信息展示更自然","textChars":13,"textLines":1,"bbox":[64,72,900,62]}
+{"kind":"shape","id":"sh/9w3m94fu","slide":3,"bbox":[64,142,92,5]}
+{"kind":"shape","id":"sh/2hwfyxob","slide":3,"bbox":[162,142,42,5]}
+{"kind":"textbox","id":"sh/r2p8nqxs","slide":3,"text":"BUPT AR Digital Human","textPreview":"BUPT AR Digital Human","textChars":21,"textLines":1,"bbox":[64,678,360,22]}
+{"kind":"textbox","id":"sh/7ed8bat4","slide":3,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[1160,676,56,24]}
+{"kind":"shape","id":"sh/itgfmlkj","slide":3,"bbox":[74,194,250,230]}
+{"kind":"shape","id":"sh/pkzupwb2","slide":3,"bbox":[74,194,6,230]}
+{"kind":"textbox","id":"sh/0z61032l","slide":3,"text":"识别","textPreview":"识别","textChars":2,"textLines":1,"bbox":[98,214,210,30]}
+{"kind":"textbox","id":"sh/72x4nap4","slide":3,"text":"以北邮校徽作为 AR 触发入口，降低使用门槛。","textPreview":"以北邮校徽作为 AR 触发入口，降低使用门槛。","textChars":23,"textLines":1,"bbox":[98,256,206,154]}
+{"kind":"shape","id":"sh/ih4byhgn","slide":3,"bbox":[354,194,250,230]}
+{"kind":"shape","id":"sh/p8nqxs72","slide":3,"bbox":[354,194,6,230]}
+{"kind":"textbox","id":"sh/0nuxc3yl","slide":3,"text":"生成","textPreview":"生成","textChars":2,"textLines":1,"bbox":[378,214,210,30]}
+{"kind":"textbox","id":"sh/7y1kre1w","slide":3,"text":"在校徽位置生成数字人，使展示从静态变为可感知。","textPreview":"在校徽位置生成数字人，使展示从静态变为可感知。","textChars":23,"textLines":1,"bbox":[378,256,206,154]}
+{"kind":"shape","id":"sh/ed8v6psf","slide":3,"bbox":[634,194,250,230]}
+{"kind":"shape","id":"sh/mlkjm1cf","slide":3,"bbox":[634,194,6,230]}
+{"kind":"textbox","id":"sh/f6dcbulw","slide":3,"text":"问答","textPreview":"问答","textChars":2,"textLines":1,"bbox":[658,214,210,30]}
+{"kind":"textbox","id":"sh/4r65wjud","slide":3,"text":"通过后端接入大模型，实现自然语言文本回复。","textPreview":"通过后端接入大模型，实现自然语言文本回复。","textChars":21,"textLines":1,"bbox":[658,256,206,154]}
+{"kind":"shape","id":"sh/xc3ylc7u","slide":3,"bbox":[914,194,250,230]}
+{"kind":"shape","id":"sh/mtwra5gb","slide":3,"bbox":[914,194,6,230]}
+{"kind":"textbox","id":"sh/fepkzupw","slide":3,"text":"播报","textPreview":"播报","textChars":2,"textLines":1,"bbox":[938,214,210,30]}
+{"kind":"textbox","id":"sh/4zidonyd","slide":3,"text":"通过语音合成和 Talking 动作提升亲和力。","textPreview":"通过语音合成和 Talking 动作提升亲和力。","textChars":24,"textLines":1,"bbox":[938,256,206,154]}
+{"kind":"textbox","id":"sh/xkf6dcbu","slide":3,"text":"设计目标","textPreview":"设计目标","textChars":4,"textLines":1,"bbox":[84,502,150,30]}
+{"kind":"textbox","id":"sh/qxs72x4n","slide":3,"text":"实现一个“可看、可问、可说”的 AR 校园数字人原型。","textPreview":"实现一个“可看、可问、可说”的 AR 校园数字人原型。","textChars":27,"textLines":1,"bbox":[84,542,850,34]}
+{"kind":"notes","id":"nt/vazxzn","slide":3,"text":"这一页从需求角度解释为什么做这个项目。传统校园信息展示往往是网页、海报或文字说明，而 AR 数字人能让入口更直观、交互更自然。四个关键词是识别、生成、问答、播报，最后收束到可看、可问、可说。约 35 秒。 "}
+{"kind":"slide","id":"sl/biirvg","slide":4,"title":"综合实践课 II · 期末项目答辩","textShapes":19}
+{"kind":"shape","id":"sh/lkjm1cfa","slide":4,"bbox":[0,0,10,720]}
+{"kind":"shape","id":"sh/at47y1kr","slide":4,"bbox":[1110,34,98,10]}
+{"kind":"shape","id":"sh/3ex0nuxc","slide":4,"bbox":[1162,54,46,10]}
+{"kind":"shape","id":"sh/sneloj2t","slide":4,"bbox":[1194,88,30,30]}
+{"kind":"textbox","id":"sh/l87ed8ba","slide":4,"text":"综合实践课 II · 期末项目答辩","textPreview":"综合实践课 II · 期末项目答辩","textChars":17,"textLines":1,"bbox":[64,34,520,26]}
+{"kind":"textbox","id":"sh/ahoza1gv","slide":4,"text":"系统分为 Unity 前端和 TypeScript 后端","textPreview":"系统分为 Unity 前端和 TypeScript 后端","textChars":28,"textLines":1,"bbox":[64,72,900,62]}
+{"kind":"shape","id":"sh/32lszqtc","slide":4,"bbox":[64,142,92,5]}
+{"kind":"shape","id":"sh/wb2hwfyx","slide":4,"bbox":[162,142,42,5]}
+{"kind":"textbox","id":"sh/lwval87e","slide":4,"text":"BUPT AR Digital Human","textPreview":"BUPT AR Digital Human","textChars":21,"textLines":1,"bbox":[64,678,360,22]}
+{"kind":"textbox","id":"sh/hoza1gvy","slide":4,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[1160,676,56,24]}
+{"kind":"shape","id":"sh/s36hcrmh","slide":4,"bbox":[70,250,230,124]}
+{"kind":"textbox","id":"sh/zidonyd0","slide":4,"text":"Unity 手机端","textPreview":"Unity 手机端","textChars":9,"textLines":1,"bbox":[86,266,198,28]}
+{"kind":"textbox","id":"sh/a1gvy90j","slide":4,"text":"AR 展示\nUI 输入\n动作与音频播放","textPreview":"AR 展示 | UI 输入 | 动作与音频播放","textChars":19,"textLines":3,"bbox":[86,300,198,66]}
+{"kind":"textbox","id":"sh/hgn29gr2","slide":4,"text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[312,288,44,40]}
+{"kind":"shape","id":"sh/svu9knih","slide":4,"bbox":[366,250,240,124]}
+{"kind":"textbox","id":"sh/za1gvy90","slide":4,"text":"TypeScript Backend","textPreview":"TypeScript Backend","textChars":18,"textLines":1,"bbox":[382,266,208,28]}
+{"kind":"textbox","id":"sh/ap4r65wj","slide":4,"text":"请求校验\nAPI 调度\n密钥保护","textPreview":"请求校验 | API 调度 | 密钥保护","textChars":16,"textLines":3,"bbox":[382,300,208,66]}
+{"kind":"textbox","id":"sh/h4byhgn2","slide":4,"text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[622,288,44,40]}
+{"kind":"shape","id":"sh/sji5snel","slide":4,"bbox":[680,190,220,102]}
+{"kind":"textbox","id":"sh/87ed8bat","slide":4,"text":"DeepSeek","textPreview":"DeepSeek","textChars":8,"textLines":1,"bbox":[696,206,188,28]}
+{"kind":"textbox","id":"sh/xs72x4na","slide":4,"text":"生成文本回复","textPreview":"生成文本回复","textChars":6,"textLines":1,"bbox":[696,240,188,44]}
+{"kind":"shape","id":"sh/q1orytsv","slide":4,"bbox":[680,338,220,102]}
+{"kind":"textbox","id":"sh/fmlkjm1c","slide":4,"text":"火山引擎 TTS","textPreview":"火山引擎 TTS","textChars":8,"textLines":1,"bbox":[696,354,188,28]}
+{"kind":"textbox","id":"sh/8z25kb6x","slide":4,"text":"把回复转为音频","textPreview":"把回复转为音频","textChars":7,"textLines":1,"bbox":[696,388,188,44]}
+{"kind":"textbox","id":"sh/1gvy90je","slide":4,"text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[914,288,44,40]}
+{"kind":"shape","id":"sh/qtcj6tov","slide":4,"bbox":[970,250,230,124]}
+{"kind":"textbox","id":"sh/je9cvixc","slide":4,"text":"Unity 播放","textPreview":"Unity 播放","textChars":8,"textLines":1,"bbox":[986,266,198,28]}
+{"kind":"textbox","id":"sh/8v6psfil","slide":4,"text":"显示回复\n播放 audioUrl\n同步 Talking","textPreview":"显示回复 | 播放 audioUrl | 同步 Talking","textChars":27,"textLines":3,"bbox":[986,300,198,66]}
+{"kind":"textbox","id":"sh/xczed8v6","slide":4,"text":"安全设计","textPreview":"安全设计","textChars":4,"textLines":1,"bbox":[84,510,150,30]}
+{"kind":"textbox","id":"sh/neloj2t8","slide":4,"text":"DeepSeek 与火山引擎密钥只保存在后端 .env，Unity 客户端不直接接触第三方 API Key。","textPreview":"DeepSeek 与火山引擎密钥只保存在后端 .env，Unity 客户端不直接接触第三方 API Key。","textChars":54,"textLines":1,"bbox":[236,510,860,58]}
+{"kind":"notes","id":"nt/biirvg","slide":4,"text":"这一页解释架构。手机端负责看得见的部分：AR、UI、数字人动作和音频播放；后端负责看不见但关键的部分：调用 DeepSeek 和火山语音服务。强调 API Key 放在后端，不放 Unity，这是安全和工程化的关键点。约 40 秒。 "}
+{"kind":"slide","id":"sl/vvhg3s","slide":5,"title":"综合实践课 II · 期末项目答辩","textShapes":14}
+{"kind":"shape","id":"sh/jqh0fepk","slide":5,"bbox":[0,0,10,720]}
+{"kind":"shape","id":"sh/8bat47y1","slide":5,"bbox":[1110,34,98,10]}
+{"kind":"shape","id":"sh/1w7mp0bi","slide":5,"bbox":[1162,54,46,10]}
+{"kind":"shape","id":"sh/qh0fepkz","slide":5,"bbox":[1194,88,30,30]}
+{"kind":"textbox","id":"sh/j2t83itg","slide":5,"text":"综合实践课 II · 期末项目答辩","textPreview":"综合实践课 II · 期末项目答辩","textChars":17,"textLines":1,"bbox":[64,34,520,26]}
+{"kind":"textbox","id":"sh/8nqxs72x","slide":5,"text":"AR Foundation 负责识别校徽并放置数字人","textPreview":"AR Foundation 负责识别校徽并放置数字人","textChars":26,"textLines":1,"bbox":[64,72,900,62]}
+{"kind":"shape","id":"sh/18jqh0fe","slide":5,"bbox":[64,142,92,5]}
+{"kind":"shape","id":"sh/ulwval87","slide":5,"bbox":[162,142,42,5]}
+{"kind":"textbox","id":"sh/j6tovaho","slide":5,"text":"BUPT AR Digital Human","textPreview":"BUPT AR Digital Human","textChars":21,"textLines":1,"bbox":[64,678,360,22]}
+{"kind":"textbox","id":"sh/j2t83itg","slide":5,"text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[1160,676,56,24]}
+{"kind":"shape","id":"sh/qh0fepkz","slide":5,"bbox":[80,206,12,12]}
+{"kind":"textbox","id":"sh/18jqh0fe","slide":5,"text":"Reference Image Library 中配置 BUPTLogo","textPreview":"Reference Image Library 中配置 BUPTLogo","textChars":36,"textLines":1,"bbox":[108,196,517,42]}
+{"kind":"shape","id":"sh/8nqxs72x","slide":5,"bbox":[80,264,12,12]}
+{"kind":"textbox","id":"sh/jqh0fepk","slide":5,"text":"ARTrackedImageManager 监听图片识别状态","textPreview":"ARTrackedImageManager 监听图片识别状态","textChars":30,"textLines":1,"bbox":[108,254,517,42]}
+{"kind":"shape","id":"sh/q5o7qpg3","slide":5,"bbox":[80,322,12,12]}
+{"kind":"textbox","id":"sh/1w7mp0bi","slide":5,"text":"识别成功后实例化 AvatarPrefab","textPreview":"识别成功后实例化 AvatarPrefab","textChars":21,"textLines":1,"bbox":[108,312,517,42]}
+{"kind":"shape","id":"sh/8bat47y1","slide":5,"bbox":[80,380,12,12]}
+{"kind":"textbox","id":"sh/ji5snelo","slide":5,"text":"通过 offset、rotation、scale 调整姿态与大小","textPreview":"通过 offset、rotation、scale 调整姿态与大小","textChars":32,"textLines":1,"bbox":[108,370,517,42]}
+{"kind":"shape","id":"sh/uxc3ylc7","slide":5,"bbox":[700,172,430,180]}
+{"kind":"textbox","id":"sh/2t83itgf","slide":5,"text":"Unity 配置截图","textPreview":"Unity 配置截图","textChars":10,"textLines":1,"bbox":[728,224,374,36]}
+{"kind":"textbox","id":"sh/re1w7mp0","slide":5,"text":"替换为 Hierarchy / Inspector：ARTrackedImageManager、Reference Image Library","textPreview":"替换为 Hierarchy / Inspector：ARTrackedImageManager、Reference Image Library","textChars":71,"textLines":1,"bbox":[736,266,358,44]}
+{"kind":"shape","id":"sh/kzupwb2h","slide":5,"bbox":[700,380,430,180]}
+{"kind":"textbox","id":"sh/9knih4by","slide":5,"text":"AR 真机截图","textPreview":"AR 真机截图","textChars":7,"textLines":1,"bbox":[728,432,374,36]}
+{"kind":"textbox","id":"sh/25kb6xkf","slide":5,"text":"替换为手机识别 BUPTLogo 后数字人站在校徽上的画面","textPreview":"替换为手机识别 BUPTLogo 后数字人站在校徽上的画面","textChars":29,"textLines":1,"bbox":[736,474,358,44]}
+{"kind":"textbox","id":"sh/rqd4vmtw","slide":5,"text":"关键脚本：ARLogoAvatarSpawner","textPreview":"关键脚本：ARLogoAvatarSpawner","textChars":24,"textLines":1,"bbox":[82,520,500,32]}
+{"kind":"textbox","id":"sh/kb6xkf6d","slide":5,"text":"只在首次识别时生成数字人，Tracking 时显示，跟踪丢失时隐藏。","textPreview":"只在首次识别时生成数字人，Tracking 时显示，跟踪丢失时隐藏。","textChars":34,"textLines":1,"bbox":[82,558,530,52]}
+{"kind":"notes","id":"nt/vvhg3s","slide":5,"text":"这一页讲 AR 部分。重点不是代码，而是流程：先在 Reference Image Library 里放入 BUPTLogo，然后 ARTrackedImageManager 识别图片，识别到目标后生成 AvatarPrefab。项目中还加入了位置、旋转和缩放参数，解决模型不在合适位置的问题。约 40 秒。 "}
+{"kind":"slide","id":"sl/0pv3cc","slide":6,"title":"综合实践课 II · 期末项目答辩","textShapes":15}
+{"kind":"shape","id":"sh/t83itgfm","slide":6,"bbox":[0,0,10,720]}
+{"kind":"shape","id":"sh/mhk3q5o7","slide":6,"bbox":[1110,34,98,10]}
+{"kind":"shape","id":"sh/b2hwfyxo","slide":6,"bbox":[1162,54,46,10]}
+{"kind":"shape","id":"sh/4byhgn29","slide":6,"bbox":[1194,88,30,30]}
+{"kind":"textbox","id":"sh/twra5gbq","slide":6,"text":"综合实践课 II · 期末项目答辩","textPreview":"综合实践课 II · 期末项目答辩","textChars":17,"textLines":1,"bbox":[64,34,520,26]}
+{"kind":"textbox","id":"sh/m58z25kb","slide":6,"text":"数字人动作通过统一控制器管理","textPreview":"数字人动作通过统一控制器管理","textChars":14,"textLines":1,"bbox":[64,72,900,62]}
+{"kind":"shape","id":"sh/bq1oryts","slide":6,"bbox":[64,142,92,5]}
+{"kind":"shape","id":"sh/47y1kre1","slide":6,"bbox":[162,142,42,5]}
+{"kind":"textbox","id":"sh/tsvu9kni","slide":6,"text":"BUPT AR Digital Human","textPreview":"BUPT AR Digital Human","textChars":21,"textLines":1,"bbox":[64,678,360,22]}
+{"kind":"textbox","id":"sh/90je9cvi","slide":6,"text":"06","textPreview":"06","textChars":2,"textLines":1,"bbox":[1160,676,56,24]}
+{"kind":"shape","id":"sh/gfmlkjm1","slide":6,"bbox":[72,180,430,300]}
+{"kind":"textbox","id":"sh/rytsvu9k","slide":6,"text":"Animator 状态机截图","textPreview":"Animator 状态机截图","textChars":14,"textLines":1,"bbox":[100,292,374,36]}
+{"kind":"textbox","id":"sh/yd0z6103","slide":6,"text":"替换为 AvatarAnimatorController：Idle / Wave / Talking","textPreview":"替换为 AvatarAnimatorController：Idle / Wave / Talking","textChars":50,"textLines":1,"bbox":[108,334,358,44]}
+{"kind":"shape","id":"sh/9s36hcrm","slide":6,"bbox":[560,184,190,160]}
+{"kind":"shape","id":"sh/g7adsji5","slide":6,"bbox":[560,184,6,160]}
+{"kind":"textbox","id":"sh/rmhk3q5o","slide":6,"text":"Idle","textPreview":"Idle","textChars":4,"textLines":1,"bbox":[584,204,150,30]}
+{"kind":"textbox","id":"sh/y1kre1w7","slide":6,"text":"默认待机状态，交互结束后回到这里。","textPreview":"默认待机状态，交互结束后回到这里。","textChars":17,"textLines":1,"bbox":[584,246,146,84]}
+{"kind":"shape","id":"sh/5o7qpg3e","slide":6,"bbox":[780,184,190,160]}
+{"kind":"shape","id":"sh/g3ex0nux","slide":6,"bbox":[780,184,6,160]}
+{"kind":"textbox","id":"sh/cfa9w3m9","slide":6,"text":"Wave","textPreview":"Wave","textChars":4,"textLines":1,"bbox":[804,204,150,30]}
+{"kind":"textbox","id":"sh/1032lszq","slide":6,"text":"扫描生成时播放一次，用于欢迎。","textPreview":"扫描生成时播放一次，用于欢迎。","textChars":15,"textLines":1,"bbox":[804,246,146,84]}
+{"kind":"shape","id":"sh/u9knih4b","slide":6,"bbox":[1000,184,190,160]}
+{"kind":"shape","id":"sh/judg7ads","slide":6,"bbox":[1000,184,6,160]}
+{"kind":"textbox","id":"sh/c7u54zid","slide":6,"text":"Talking","textPreview":"Talking","textChars":7,"textLines":1,"bbox":[1024,204,150,30]}
+{"kind":"textbox","id":"sh/1orytsvu","slide":6,"text":"播放语音时循环，结束后停止。","textPreview":"播放语音时循环，结束后停止。","textChars":14,"textLines":1,"bbox":[1024,246,146,84]}
+{"kind":"textbox","id":"sh/u18jqh0f","slide":6,"text":"对外接口","textPreview":"对外接口","textChars":4,"textLines":1,"bbox":[560,410,160,30]}
+{"kind":"textbox","id":"sh/jm1cfa9w","slide":6,"text":"PlayWave()    StartTalking()    StopTalking()    ResetToIdle()","textPreview":"PlayWave()    StartTalking()    StopTalking()    ResetToIdle()","textChars":62,"textLines":1,"bbox":[560,456,610,36]}
+{"kind":"textbox","id":"sh/cvixczed","slide":6,"text":"聊天系统只调用 AvatarController，不直接操作 Animator，降低耦合。","textPreview":"聊天系统只调用 AvatarController，不直接操作 Animator，降低耦合。","textChars":45,"textLines":1,"bbox":[560,512,600,48]}
+{"kind":"notes","id":"nt/0pv3cc","slide":6,"text":"这一页讲数字人动作。模型来自 Mixamo，整理成 AvatarPrefab。Animator 只保留三个核心状态：Idle、Wave 和 Talking。外部逻辑不直接改 Animator 参数，而是统一调用 AvatarController，这样后续无论文本还是语音交互都能复用同一套动作接口。约 40 秒。 "}
+{"kind":"slide","id":"sl/a8zneh","slide":7,"title":"综合实践课 II · 期末项目答辩","textShapes":23}
+{"kind":"shape","id":"sh/61032lsz","slide":7,"bbox":[0,0,10,720]}
+{"kind":"shape","id":"sh/dsji5sne","slide":7,"bbox":[1110,34,98,10]}
+{"kind":"shape","id":"sh/o7qpg3ex","slide":7,"bbox":[1162,54,46,10]}
+{"kind":"shape","id":"sh/vy90je9c","slide":7,"bbox":[1194,88,30,30]}
+{"kind":"textbox","id":"sh/6dcbulwv","slide":7,"text":"综合实践课 II · 期末项目答辩","textPreview":"综合实践课 II · 期末项目答辩","textChars":17,"textLines":1,"bbox":[64,34,520,26]}
+{"kind":"textbox","id":"sh/d4vmtwra","slide":7,"text":"文本问答和语音播报形成闭环","textPreview":"文本问答和语音播报形成闭环","textChars":13,"textLines":1,"bbox":[64,72,900,62]}
+{"kind":"shape","id":"sh/oj2t83it","slide":7,"bbox":[64,142,92,5]}
+{"kind":"shape","id":"sh/z25kb6xk","slide":7,"bbox":[162,142,42,5]}
+{"kind":"textbox","id":"sh/6hcrmhk3","slide":7,"text":"BUPT AR Digital Human","textPreview":"BUPT AR Digital Human","textChars":21,"textLines":1,"bbox":[64,678,360,22]}
+{"kind":"textbox","id":"sh/gr2p8nqx","slide":7,"text":"07","textPreview":"07","textChars":2,"textLines":1,"bbox":[1160,676,56,24]}
+{"kind":"shape","id":"sh/9cvixcze","slide":7,"bbox":[82,232,180,100]}
+{"kind":"textbox","id":"sh/ylc7u54z","slide":7,"text":"输入问题","textPreview":"输入问题","textChars":4,"textLines":1,"bbox":[98,248,148,28]}
+{"kind":"textbox","id":"sh/r65wjudg","slide":7,"text":"Unity 文本框","textPreview":"Unity 文本框","textChars":9,"textLines":1,"bbox":[98,282,148,42]}
+{"kind":"textbox","id":"sh/g3ex0nux","slide":7,"text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[270,262,38,40]}
+{"kind":"shape","id":"sh/5o7qpg3e","slide":7,"bbox":[322,232,190,100]}
+{"kind":"textbox","id":"sh/yxobm58z","slide":7,"text":"DeepSeek 回复","textPreview":"DeepSeek 回复","textChars":11,"textLines":1,"bbox":[338,248,158,28]}
+{"kind":"textbox","id":"sh/nih4byhg","slide":7,"text":"后端生成 reply/action","textPreview":"后端生成 reply/action","textChars":17,"textLines":1,"bbox":[338,282,158,42]}
+{"kind":"textbox","id":"sh/g7adsji5","slide":7,"text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[520,262,38,40]}
+{"kind":"shape","id":"sh/9s36hcrm","slide":7,"bbox":[572,232,180,100]}
+{"kind":"textbox","id":"sh/twra5gbq","slide":7,"text":"火山 TTS","textPreview":"火山 TTS","textChars":6,"textLines":1,"bbox":[588,248,148,28]}
+{"kind":"textbox","id":"sh/4byhgn29","slide":7,"text":"把 reply 合成音频","textPreview":"把 reply 合成音频","textChars":12,"textLines":1,"bbox":[588,282,148,42]}
+{"kind":"textbox","id":"sh/bq1oryts","slide":7,"text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[760,262,38,40]}
+{"kind":"shape","id":"sh/m58z25kb","slide":7,"bbox":[812,232,190,100]}
+{"kind":"textbox","id":"sh/t83itgfm","slide":7,"text":"返回 audioUrl","textPreview":"返回 audioUrl","textChars":11,"textLines":1,"bbox":[828,248,158,28]}
+{"kind":"textbox","id":"sh/4nap4r65","slide":7,"text":"后端保存音频文件","textPreview":"后端保存音频文件","textChars":8,"textLines":1,"bbox":[828,282,158,42]}
+{"kind":"textbox","id":"sh/b2hwfyxo","slide":7,"text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[1010,262,38,40]}
+{"kind":"shape","id":"sh/mhk3q5o7","slide":7,"bbox":[1062,232,150,100]}
+{"kind":"textbox","id":"sh/tgfmlkjm","slide":7,"text":"数字人说话","textPreview":"数字人说话","textChars":5,"textLines":1,"bbox":[1078,248,118,28]}
+{"kind":"textbox","id":"sh/4vmtwra5","slide":7,"text":"播放时 Talking","textPreview":"播放时 Talking","textChars":11,"textLines":1,"bbox":[1078,282,118,42]}
+{"kind":"textbox","id":"sh/epkzupwb","slide":7,"text":"后端接口","textPreview":"后端接口","textChars":4,"textLines":1,"bbox":[86,430,140,30]}
+{"kind":"textbox","id":"sh/7adsji5s","slide":7,"text":"POST /chat-tts 返回 { reply, action, audioUrl }","textPreview":"POST /chat-tts 返回 { reply, action, audioUrl }","textChars":45,"textLines":1,"bbox":[240,430,650,34]}
+{"kind":"textbox","id":"sh/wval87ed","slide":7,"text":"Unity 下载 audioUrl 播放音频，播放开始调用 StartTalking，播放结束调用 StopTalking。","textPreview":"Unity 下载 audioUrl 播放音频，播放开始调用 StartTalking，播放结束调用 StopTalking。","textChars":62,"textLines":1,"bbox":[86,486,900,46]}
+{"kind":"shape","id":"sh/pg3ex0nu","slide":7,"bbox":[916,430,250,138]}
+{"kind":"textbox","id":"sh/e1w7mp0b","slide":7,"text":"问答 UI 截图","textPreview":"问答 UI 截图","textChars":8,"textLines":1,"bbox":[944,461,194,36]}
+{"kind":"textbox","id":"sh/7mp0bi9s","slide":7,"text":"替换为输入问题和数字人回复的界面","textPreview":"替换为输入问题和数字人回复的界面","textChars":16,"textLines":1,"bbox":[952,503,178,44]}
+{"kind":"notes","id":"nt/a8zneh","slide":7,"text":"这一页讲交互闭环。用户输入文本后，Unity 请求后端的 /chat-tts。后端先调用 DeepSeek 得到回答，再调用火山语音合成生成音频文件，并把 audioUrl 返回给 Unity。Unity 播放这段音频，同时让数字人进入 Talking 动作。约 40 秒。 "}
+{"kind":"slide","id":"sl/a6umcg","slide":8,"title":"综合实践课 II · 期末项目答辩","textShapes":14}
+{"kind":"shape","id":"sh/ji5snelo","slide":8,"bbox":[0,0,10,720]}
+{"kind":"shape","id":"sh/c3ylc7u5","slide":8,"bbox":[1110,34,98,10]}
+{"kind":"shape","id":"sh/1kre1w7m","slide":8,"bbox":[1162,54,46,10]}
+{"kind":"shape","id":"sh/ulwval87","slide":8,"bbox":[1194,88,30,30]}
+{"kind":"textbox","id":"sh/j6tovaho","slide":8,"text":"综合实践课 II · 期末项目答辩","textPreview":"综合实践课 II · 期末项目答辩","textChars":17,"textLines":1,"bbox":[64,34,520,26]}
+{"kind":"textbox","id":"sh/crmhk3q5","slide":8,"text":"关键问题通过工程化拆分解决","textPreview":"关键问题通过工程化拆分解决","textChars":13,"textLines":1,"bbox":[64,72,900,62]}
+{"kind":"shape","id":"sh/1cfa9w3m","slide":8,"bbox":[64,142,92,5]}
+{"kind":"shape","id":"sh/qh0fepkz","slide":8,"bbox":[162,142,42,5]}
+{"kind":"textbox","id":"sh/j2t83itg","slide":8,"text":"BUPT AR Digital Human","textPreview":"BUPT AR Digital Human","textChars":21,"textLines":1,"bbox":[64,678,360,22]}
+{"kind":"textbox","id":"sh/byhgn29g","slide":8,"text":"08","textPreview":"08","textChars":2,"textLines":1,"bbox":[1160,676,56,24]}
+{"kind":"textbox","id":"sh/idonyd0z","slide":8,"text":"问题","textPreview":"问题","textChars":2,"textLines":1,"bbox":[104,178,220,32]}
+{"kind":"shape","id":"sh/t47y1kre","slide":8,"bbox":[72,168,420,48]}
+{"kind":"shape","id":"sh/0je9cvix","slide":8,"bbox":[520,168,620,48]}
+{"kind":"textbox","id":"sh/b6xkf6dc","slide":8,"text":"解决方案","textPreview":"解决方案","textChars":4,"textLines":1,"bbox":[544,178,220,32]}
+{"kind":"shape","id":"sh/il0rqd4v","slide":8,"bbox":[72,238,420,62]}
+{"kind":"shape","id":"sh/tcj6tova","slide":8,"bbox":[520,238,620,62]}
+{"kind":"textbox","id":"sh/0rqd4vmt","slide":8,"text":"AR 模型位置不稳定","textPreview":"AR 模型位置不稳定","textChars":10,"textLines":1,"bbox":[96,255,360,28]}
+{"kind":"textbox","id":"sh/bi9s36hc","slide":8,"text":"加入 positionOffset、rotationOffset、scaleMultiplier 参数","textPreview":"加入 positionOffset、rotationOffset、scaleMultiplier 参数","textChars":51,"textLines":1,"bbox":[544,253,560,32]}
+{"kind":"shape","id":"sh/ixczed8v","slide":8,"bbox":[72,326,420,62]}
+{"kind":"shape","id":"sh/al87ed8b","slide":8,"bbox":[520,326,620,62]}
+{"kind":"textbox","id":"sh/z61032ls","slide":8,"text":"API Key 不能放 Unity","textPreview":"API Key 不能放 Unity","textChars":17,"textLines":1,"bbox":[96,343,360,28]}
+{"kind":"textbox","id":"sh/orytsvu9","slide":8,"text":"统一放在后端 .env，由 TypeScript 后端转发","textPreview":"统一放在后端 .env，由 TypeScript 后端转发","textChars":29,"textLines":1,"bbox":[544,341,560,32]}
+{"kind":"shape","id":"sh/hcrmhk3q","slide":8,"bbox":[72,414,420,62]}
+{"kind":"shape","id":"sh/a9w3m94f","slide":8,"bbox":[520,414,620,62]}
+{"kind":"textbox","id":"sh/zupwb2hw","slide":8,"text":"手机不能访问 localhost","textPreview":"手机不能访问 localhost","textChars":16,"textLines":1,"bbox":[96,431,360,28]}
+{"kind":"textbox","id":"sh/sfil0rqd","slide":8,"text":"使用局域网 IP 调试，演示阶段接入 Cloudflare Tunnel","textPreview":"使用局域网 IP 调试，演示阶段接入 Cloudflare Tunnel","textChars":36,"textLines":1,"bbox":[544,429,560,32]}
+{"kind":"shape","id":"sh/h0fepkzu","slide":8,"bbox":[72,502,420,62]}
+{"kind":"shape","id":"sh/65wjudg7","slide":8,"bbox":[520,502,620,62]}
+{"kind":"textbox","id":"sh/zqtcj6to","slide":8,"text":"语音与动作不同步","textPreview":"语音与动作不同步","textChars":8,"textLines":1,"bbox":[96,519,360,28]}
+{"kind":"textbox","id":"sh/psfil0rq","slide":8,"text":"播放音频时 StartTalking，播放结束 StopTalking","textPreview":"播放音频时 StartTalking，播放结束 StopTalking","textChars":35,"textLines":1,"bbox":[544,517,560,32]}
+{"kind":"notes","id":"nt/a6umcg","slide":8,"text":"这一页展示项目不是简单拼接，而是解决了实际工程问题。AR 部分要调模型位置和缩放；API Key 不能放客户端，所以引入后端；手机不能访问 localhost，所以使用局域网或公网隧道；语音和动作同步通过播放音频状态驱动。约 40 秒。 "}
+{"kind":"slide","id":"sl/rqva01","slide":9,"title":"综合实践课 II · 期末项目答辩","textShapes":19}
+{"kind":"shape","id":"sh/fa9w3m94","slide":9,"bbox":[0,0,10,720]}
+{"kind":"shape","id":"sh/8v6psfil","slide":9,"bbox":[1110,34,98,10]}
+{"kind":"shape","id":"sh/xczed8v6","slide":9,"bbox":[1162,54,46,10]}
+{"kind":"shape","id":"sh/qd4vmtwr","slide":9,"bbox":[1194,88,30,30]}
+{"kind":"textbox","id":"sh/fyxobm58","slide":9,"text":"综合实践课 II · 期末项目答辩","textPreview":"综合实践课 II · 期末项目答辩","textChars":17,"textLines":1,"bbox":[64,34,520,26]}
+{"kind":"textbox","id":"sh/8jqh0fep","slide":9,"text":"当前原型已跑通完整交互链路","textPreview":"当前原型已跑通完整交互链路","textChars":13,"textLines":1,"bbox":[64,72,900,62]}
+{"kind":"shape","id":"sh/x4nap4r6","slide":9,"bbox":[64,142,92,5]}
+{"kind":"shape","id":"sh/q1orytsv","slide":9,"bbox":[162,142,42,5]}
+{"kind":"textbox","id":"sh/fmlkjm1c","slide":9,"text":"BUPT AR Digital Human","textPreview":"BUPT AR Digital Human","textChars":21,"textLines":1,"bbox":[64,678,360,22]}
+{"kind":"textbox","id":"sh/jqh0fepk","slide":9,"text":"09","textPreview":"09","textChars":2,"textLines":1,"bbox":[1160,676,56,24]}
+{"kind":"shape","id":"sh/q5o7qpg3","slide":9,"bbox":[72,176,420,320]}
+{"kind":"textbox","id":"sh/1w7mp0bi","slide":9,"text":"最终效果截图","textPreview":"最终效果截图","textChars":6,"textLines":1,"bbox":[100,298,364,36]}
+{"kind":"textbox","id":"sh/8bat47y1","slide":9,"text":"替换为：扫描校徽、数字人显示、回复文本和语音播放中的画面","textPreview":"替换为：扫描校徽、数字人显示、回复文本和语音播放中的画面","textChars":28,"textLines":1,"bbox":[108,340,348,44]}
+{"kind":"textbox","id":"sh/j2t83itg","slide":9,"text":"当前实现","textPreview":"当前实现","textChars":4,"textLines":1,"bbox":[548,174,160,32]}
+{"kind":"shape","id":"sh/qh0fepkz","slide":9,"bbox":[552,236,12,12]}
+{"kind":"textbox","id":"sh/18jqh0fe","slide":9,"text":"扫描校徽生成数字人","textPreview":"扫描校徽生成数字人","textChars":9,"textLines":1,"bbox":[580,226,542,42]}
+{"kind":"shape","id":"sh/8nqxs72x","slide":9,"bbox":[552,290,12,12]}
+{"kind":"textbox","id":"sh/j6tovaho","slide":9,"text":"文本问答与语音播报","textPreview":"文本问答与语音播报","textChars":9,"textLines":1,"bbox":[580,280,542,42]}
+{"kind":"shape","id":"sh/ulwval87","slide":9,"bbox":[552,344,12,12]}
+{"kind":"textbox","id":"sh/ed8v6psf","slide":9,"text":"播放语音联动 Talking 动作","textPreview":"播放语音联动 Talking 动作","textChars":17,"textLines":1,"bbox":[580,334,542,42]}
+{"kind":"textbox","id":"sh/7y1kre1w","slide":9,"text":"未来扩展","textPreview":"未来扩展","textChars":4,"textLines":1,"bbox":[548,426,160,32]}
+{"kind":"shape","id":"sh/wjudg7ad","slide":9,"bbox":[548,482,150,82]}
+{"kind":"textbox","id":"sh/p4r65wju","slide":9,"text":"语音输入","textPreview":"语音输入","textChars":4,"textLines":1,"bbox":[564,498,118,28]}
+{"kind":"textbox","id":"sh/i5sneloj","slide":9,"text":"录音上传识别\n作为扩展","textPreview":"录音上传识别 | 作为扩展","textChars":11,"textLines":2,"bbox":[564,532,118,24]}
+{"kind":"textbox","id":"sh/7qpg3ex0","slide":9,"text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[700,500,34,40]}
+{"kind":"shape","id":"sh/0bi9s36h","slide":9,"bbox":[740,482,150,82]}
+{"kind":"textbox","id":"sh/pwb2hwfy","slide":9,"text":"知识库","textPreview":"知识库","textChars":3,"textLines":1,"bbox":[756,498,118,28]}
+{"kind":"textbox","id":"sh/itgfmlkj","slide":9,"text":"接入校园资料","textPreview":"接入校园资料","textChars":6,"textLines":1,"bbox":[756,532,118,24]}
+{"kind":"textbox","id":"sh/7ed8bat4","slide":9,"text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[892,500,34,40]}
+{"kind":"shape","id":"sh/xkf6dcbu","slide":9,"bbox":[932,482,180,82]}
+{"kind":"textbox","id":"sh/4zidonyd","slide":9,"text":"表情口型","textPreview":"表情口型","textChars":4,"textLines":1,"bbox":[948,498,148,28]}
+{"kind":"textbox","id":"sh/fepkzupw","slide":9,"text":"更自然的数字人","textPreview":"更自然的数字人","textChars":7,"textLines":1,"bbox":[948,532,148,24]}
+{"kind":"notes","id":"nt/rqva01","slide":9,"text":"这一页总结效果和未来。当前稳定链路是：扫描校徽、生成数字人、文本问答、语音播报、动作联动。语音输入如果现场还不稳定，就不要说成已完成，可以说已经预留为未来扩展方向。后续还可以接校园知识库、表情和口型同步。约 40 秒。 "}
+{"kind":"slide","id":"sl/ks4fk2","slide":10,"title":"谢谢聆听","textShapes":7}
+{"kind":"shape","id":"sh/5o7qpg3e","slide":10,"bbox":[0,0,10,720]}
+{"kind":"shape","id":"sh/yxobm58z","slide":10,"bbox":[1110,34,98,10]}
+{"kind":"shape","id":"sh/nih4byhg","slide":10,"bbox":[1162,54,46,10]}
+{"kind":"shape","id":"sh/gr2p8nqx","slide":10,"bbox":[1194,88,30,30]}
+{"kind":"textbox","id":"sh/9cvixcze","slide":10,"text":"谢谢聆听","textPreview":"谢谢聆听","textChars":4,"textLines":1,"bbox":[86,172,520,72]}
+{"kind":"textbox","id":"sh/ylc7u54z","slide":10,"text":"欢迎老师批评指正","textPreview":"欢迎老师批评指正","textChars":8,"textLines":1,"bbox":[90,260,420,40]}
+{"kind":"shape","id":"sh/r65wjudg","slide":10,"bbox":[92,336,124,6]}
+{"kind":"textbox","id":"sh/gfmlkjm1","slide":10,"text":"项目关键词","textPreview":"项目关键词","textChars":5,"textLines":1,"bbox":[90,394,180,28]}
+{"kind":"textbox","id":"sh/90je9cvi","slide":10,"text":"Unity / AR Foundation / Mixamo / TypeScript / DeepSeek / 火山引擎 TTS","textPreview":"Unity / AR Foundation / Mixamo / TypeScript / DeepSeek / 火山引擎 TTS","textChars":65,"textLines":1,"bbox":[90,438,710,32]}
+{"kind":"shape","id":"sh/lc7u54zi","slide":10,"bbox":[830,150,310,360]}
+{"kind":"textbox","id":"sh/wra5gbq1","slide":10,"text":"现场演示入口","textPreview":"现场演示入口","textChars":6,"textLines":1,"bbox":[858,292,254,36]}
+{"kind":"textbox","id":"sh/36hcrmhk","slide":10,"text":"可替换为二维码、演示截图或项目仓库结构截图","textPreview":"可替换为二维码、演示截图或项目仓库结构截图","textChars":21,"textLines":1,"bbox":[866,334,238,44]}
+{"kind":"textbox","id":"sh/eloj2t83","slide":10,"text":"Q & A","textPreview":"Q & A","textChars":5,"textLines":1,"bbox":[92,572,200,42]}
+{"kind":"notes","id":"nt/ks4fk2","slide":10,"text":"结束时简短收束：本项目完成了基于校徽识别的 AR 数字人交互原型，重点价值是把静态校园标识转化为可交互入口。随后进入现场演示或回答问题。约 20 到 30 秒。 "}

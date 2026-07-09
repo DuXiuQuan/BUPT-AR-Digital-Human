@@ -97,6 +97,12 @@ pnpm-debug.log*
 .pnpm-store/
 .cache/
 backend/.cache/
+backend/public/audio/*.mp3
+backend/public/audio/*.wav
+backend/public/audio/*.pcm
+backend/public/audio/*.ogg
+backend/public/audio/*.opus
+!backend/public/audio/.gitkeep
 
 # =========================================================
 # TypeScript / tooling cache

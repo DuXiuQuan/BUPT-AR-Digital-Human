@@ -12,6 +12,16 @@ export const ChatResponseSchema = z.object({
   action: ChatActionSchema
 }).strip();
 
+export const ChatTtsResponseSchema = ChatResponseSchema.extend({
+  audioUrl: z.string()
+}).strip();
+
+export const VoiceChatResponseSchema = ChatTtsResponseSchema.extend({
+  recognizedText: z.string().trim().min(1)
+}).strip();
+
 export type ChatAction = z.infer<typeof ChatActionSchema>;
 export type ChatRequest = z.infer<typeof ChatRequestSchema>;
 export type ChatResponse = z.infer<typeof ChatResponseSchema>;
+export type ChatTtsResponse = z.infer<typeof ChatTtsResponseSchema>;
+export type VoiceChatResponse = z.infer<typeof VoiceChatResponseSchema>;

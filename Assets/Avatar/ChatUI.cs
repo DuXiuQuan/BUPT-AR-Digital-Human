@@ -2,6 +2,7 @@ using System.Collections;
 using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
+using UnityEngine.Networking;
 using UnityEngine.UI;
 
 public class ChatUI : MonoBehaviour
@@ -12,13 +13,16 @@ public class ChatUI : MonoBehaviour
     [SerializeField] private TMP_InputField inputField;
     [SerializeField] private Button sendButton;
     [SerializeField] private TextMeshProUGUI replyText;
+    [SerializeField] private AudioSource audioSource;
 
     [Header("Talking")]
     [SerializeField, Range(4f, 10f)] private float minimumTalkingSeconds = 5f;
     [SerializeField, Range(5f, 12f)] private float maximumTalkingSeconds = 8f;
     [SerializeField, Range(6f, 20f)] private float estimatedCharactersPerSecond = 10f;
+    [SerializeField, Range(0f, 2f)] private float waveAudioDelaySeconds = 0.8f;
 
     private Coroutine talkingRoutine;
+    private Coroutine audioRoutine;
     private float activeTalkingSeconds = 5f;
 
     private void Awake()
@@ -44,6 +48,9 @@ public class ChatUI : MonoBehaviour
         {
             sendButton.onClick.RemoveListener(OnSendClicked);
         }
+
+        StopAudioRoutine();
+        StopTalkingRoutine();
     }
 
     private void Update()
@@ -73,6 +80,11 @@ public class ChatUI : MonoBehaviour
         if (replyText == null)
         {
             replyText = GetComponentInChildren<TextMeshProUGUI>(true);
+        }
+
+        if (audioSource == null)
+        {
+            audioSource = GetComponentInChildren<AudioSource>(true);
         }
     }
 
@@ -116,10 +128,39 @@ public class ChatUI : MonoBehaviour
     {
         Debug.Log($"ChatUI: Chat success. Action={response.action}");
 
-        SetReplyText(response.reply);
-        ApplyAvatarAction(response.action, response.reply);
+        HandleBotResponse(response);
         SetSendButtonInteractable(true);
         SetInputFieldInteractable(true);
+    }
+
+    public void HandleBotResponse(ChatResponse response, string recognizedText = "")
+    {
+        if (response == null)
+        {
+            ShowError("Chat response is empty.");
+            ResetAvatarToIdle();
+            return;
+        }
+
+        string displayText = response.reply;
+        if (!string.IsNullOrWhiteSpace(recognizedText))
+        {
+            displayText = "\u6211\u8bf4\uff1a" + recognizedText.Trim() + "\n\u6570\u5b57\u4eba\uff1a" + response.reply;
+        }
+
+        SetReplyText(displayText);
+        ApplyAvatarAction(response.action, response.reply, response.audioUrl);
+    }
+
+    public void ShowStatus(string status)
+    {
+        SetReplyText(status);
+    }
+
+    public void ShowExternalError(string error)
+    {
+        ShowError(error);
+        ResetAvatarToIdle();
     }
 
     private void OnChatError(string error)
@@ -127,19 +168,16 @@ public class ChatUI : MonoBehaviour
         Debug.LogError($"ChatUI: Chat failed. {error}");
 
         SetReplyText("\u8bf7\u6c42\u5931\u8d25\uff1a" + error);
+        StopAudioRoutine();
         StopTalkingRoutine();
 
-        AvatarController controller = ResolveAvatarController();
-        if (controller != null)
-        {
-            controller.ResetToIdle();
-        }
+        ResetAvatarToIdle();
 
         SetSendButtonInteractable(true);
         SetInputFieldInteractable(true);
     }
 
-    private void ApplyAvatarAction(string action, string reply)
+    private void ApplyAvatarAction(string action, string reply, string audioUrl)
     {
         AvatarController controller = ResolveAvatarController();
         if (controller == null)
@@ -153,13 +191,19 @@ public class ChatUI : MonoBehaviour
         switch (normalizedAction)
         {
             case "wave":
+                StopAudioRoutine();
                 StopTalkingRoutine();
                 controller.PlayWave();
+                PlayResponseAudioIfAvailable(controller, audioUrl, waveAudioDelaySeconds);
                 break;
 
             case "idle":
+                StopAudioRoutine();
                 StopTalkingRoutine();
-                controller.ResetToIdle();
+                if (!PlayResponseAudioIfAvailable(controller, audioUrl, 0f))
+                {
+                    controller.ResetToIdle();
+                }
                 break;
 
             case "talk":
@@ -169,8 +213,90 @@ public class ChatUI : MonoBehaviour
                     Debug.LogWarning($"ChatUI: Unknown action '{action}', defaulting to talk.");
                 }
 
-                StartTalkingForReply(controller, reply);
+                if (!PlayResponseAudioIfAvailable(controller, audioUrl, 0f))
+                {
+                    StartTalkingForReply(controller, reply);
+                }
                 break;
+        }
+    }
+
+    private bool PlayResponseAudioIfAvailable(AvatarController controller, string audioUrl, float startDelaySeconds)
+    {
+        if (string.IsNullOrWhiteSpace(audioUrl))
+        {
+            Debug.Log("ChatUI: No audioUrl in response. Using action fallback.");
+            return false;
+        }
+
+        StopAudioRoutine();
+        StopTalkingRoutine();
+        audioRoutine = StartCoroutine(PlayResponseAudioRoutine(controller, audioUrl.Trim(), startDelaySeconds));
+        return true;
+    }
+
+    private IEnumerator PlayResponseAudioRoutine(AvatarController controller, string audioUrl, float startDelaySeconds)
+    {
+        ResolveAudioSource();
+
+        if (audioSource == null)
+        {
+            Debug.LogWarning("ChatUI: AudioSource is missing. Falling back to estimated talking duration.");
+            StartTalkingForReply(controller, replyText != null ? replyText.text : string.Empty);
+            audioRoutine = null;
+            yield break;
+        }
+
+        Debug.Log($"ChatUI: Downloading TTS audio from {audioUrl}");
+
+        using (UnityWebRequest request = UnityWebRequestMultimedia.GetAudioClip(audioUrl, AudioType.MPEG))
+        {
+            yield return request.SendWebRequest();
+
+            if (request.result == UnityWebRequest.Result.ConnectionError
+                || request.result == UnityWebRequest.Result.ProtocolError
+                || request.result == UnityWebRequest.Result.DataProcessingError)
+            {
+                Debug.LogError($"ChatUI: Audio download failed. Code={request.responseCode}, Error={request.error}");
+                StartTalkingForReply(controller, replyText != null ? replyText.text : string.Empty);
+                audioRoutine = null;
+                yield break;
+            }
+
+            AudioClip clip = DownloadHandlerAudioClip.GetContent(request);
+            if (clip == null)
+            {
+                Debug.LogError("ChatUI: Downloaded audio clip is null.");
+                StartTalkingForReply(controller, replyText != null ? replyText.text : string.Empty);
+                audioRoutine = null;
+                yield break;
+            }
+
+            if (startDelaySeconds > 0f)
+            {
+                yield return new WaitForSeconds(startDelaySeconds);
+            }
+
+            audioSource.Stop();
+            audioSource.clip = clip;
+
+            if (controller != null)
+            {
+                controller.StartTalking();
+            }
+
+            audioSource.Play();
+            Debug.Log($"ChatUI: TTS audio playing. Length={clip.length:0.00}s");
+
+            yield return new WaitWhile(() => audioSource != null && audioSource.isPlaying);
+
+            if (controller != null)
+            {
+                controller.StopTalking();
+            }
+
+            audioRoutine = null;
+            Debug.Log("ChatUI: TTS audio finished.");
         }
     }
 
@@ -201,6 +327,20 @@ public class ChatUI : MonoBehaviour
         {
             StopCoroutine(talkingRoutine);
             talkingRoutine = null;
+        }
+    }
+
+    private void StopAudioRoutine()
+    {
+        if (audioRoutine != null)
+        {
+            StopCoroutine(audioRoutine);
+            audioRoutine = null;
+        }
+
+        if (audioSource != null && audioSource.isPlaying)
+        {
+            audioSource.Stop();
         }
     }
 
@@ -235,6 +375,8 @@ public class ChatUI : MonoBehaviour
         {
             ResolveAvatarController();
         }
+
+        ResolveAudioSource();
     }
 
     private void ConfigureUiInteraction()
@@ -395,10 +537,40 @@ public class ChatUI : MonoBehaviour
         return null;
     }
 
+    private void ResolveAudioSource()
+    {
+        if (audioSource != null)
+        {
+            audioSource.playOnAwake = false;
+            return;
+        }
+
+        audioSource = GetComponent<AudioSource>();
+        if (audioSource == null)
+        {
+            audioSource = gameObject.AddComponent<AudioSource>();
+            Debug.Log("ChatUI: Added missing AudioSource.");
+        }
+
+        audioSource.playOnAwake = false;
+    }
+
     private void ShowError(string error)
     {
         Debug.LogError($"ChatUI: {error}");
         SetReplyText("\u9519\u8bef\uff1a" + error);
+    }
+
+    private void ResetAvatarToIdle()
+    {
+        StopAudioRoutine();
+        StopTalkingRoutine();
+
+        AvatarController controller = ResolveAvatarController();
+        if (controller != null)
+        {
+            controller.ResetToIdle();
+        }
     }
 
     private void SetReplyText(string text)

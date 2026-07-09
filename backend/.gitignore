@@ -1,0 +1,5 @@
+.env
+.npm-cache/
+uploads/
+public/audio/*
+!public/audio/.gitkeep

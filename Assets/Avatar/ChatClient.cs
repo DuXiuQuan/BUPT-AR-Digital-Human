@@ -16,12 +16,13 @@ public class ChatResponse
 {
     public string reply;
     public string action;
+    public string audioUrl;
 }
 
 public class ChatClient : MonoBehaviour
 {
     [Header("Backend")]
-    [SerializeField] private string serverUrl = "http://10.21.164.69:3000/chat";
+    [SerializeField] private string serverUrl = "https://digitalman.dxqdxq.asia/chat-tts";
     [SerializeField] private string sessionId = "demo";
     [SerializeField] private int timeoutSeconds = 30;
 
@@ -106,7 +107,7 @@ public class ChatClient : MonoBehaviour
                 yield break;
             }
 
-            Debug.Log($"ChatClient: Reply received. Action={response.action}");
+            Debug.Log($"ChatClient: Reply received. Action={response.action}, HasAudio={!string.IsNullOrWhiteSpace(response.audioUrl)}");
             onSuccess?.Invoke(response);
         }
     }

@@ -12,7 +12,8 @@ using UnityEngine.UI;
 public static class DigitalmanChatSetup
 {
     private const string ScenePath = "Assets/Scenes/SampleScene.scene";
-    private const string ServerUrl = "http://10.21.164.69:3000/chat";
+    private const string ServerUrl = "https://digitalman.dxqdxq.asia/chat-tts";
+    private const string VoiceServerUrl = "https://digitalman.dxqdxq.asia/voice-chat";
     private const string DoneMarkerPath = "Assets/Avatar/BackendChatUI.v4.scene-setup.done";
 
     static DigitalmanChatSetup()
@@ -41,16 +42,52 @@ public static class DigitalmanChatSetup
         TMP_InputField inputField = EnsureInputField(panel, chineseFontAsset);
         Button sendButton = EnsureSendButton(panel, chineseFontAsset);
         ChatUI chatUi = EnsureChatUi(panel, chatClient, inputField, sendButton, replyText);
+        Button voiceButton = EnsureVoiceButton(panel, chineseFontAsset, chatUi);
         UIHealthCheck healthCheck = EnsureHealthCheck(canvas.gameObject, inputField, sendButton, replyText);
 
         EditorUtility.SetDirty(chatClient);
         EditorUtility.SetDirty(chatUi);
+        EditorUtility.SetDirty(voiceButton);
         EditorUtility.SetDirty(healthCheck);
         EditorSceneManager.MarkSceneDirty(activeScene);
         EditorSceneManager.SaveScene(activeScene);
         WriteDoneMarker();
 
         Debug.Log("DigitalmanChatSetup: Backend chat UI is ready. Server URL: " + ServerUrl);
+    }
+
+    [MenuItem("Digitalman/Chat/Add Voice Button Only")]
+    public static void AddVoiceButtonOnly()
+    {
+        Scene activeScene = SceneManager.GetActiveScene();
+        if (activeScene.path != ScenePath)
+        {
+            activeScene = EditorSceneManager.OpenScene(ScenePath, OpenSceneMode.Single);
+        }
+
+        GameObject panelObject = GameObject.Find("ChatPanel");
+        if (panelObject == null)
+        {
+            Debug.LogError("DigitalmanChatSetup: ChatPanel not found. Run Digitalman/Chat/Setup Backend Chat UI first.");
+            return;
+        }
+
+        ChatUI chatUi = Object.FindObjectOfType<ChatUI>();
+        if (chatUi == null)
+        {
+            Debug.LogError("DigitalmanChatSetup: ChatUI not found. Run Digitalman/Chat/Setup Backend Chat UI first.");
+            return;
+        }
+
+        TMP_FontAsset chineseFontAsset = FindChineseTmpFontAsset();
+        Button voiceButton = EnsureVoiceButton(panelObject.transform, chineseFontAsset, chatUi);
+
+        EditorUtility.SetDirty(voiceButton);
+        EditorUtility.SetDirty(chatUi);
+        EditorSceneManager.MarkSceneDirty(activeScene);
+        EditorSceneManager.SaveScene(activeScene);
+
+        Debug.Log("DigitalmanChatSetup: Voice button is ready. Voice URL: " + VoiceServerUrl);
     }
 
     private static void AutoSetupOnce()
@@ -66,7 +103,7 @@ public static class DigitalmanChatSetup
             return;
         }
 
-        if (File.Exists(ToFullPath(DoneMarkerPath)) && GameObject.Find("ChatCanvas") != null && GameObject.Find("ChatClient") != null)
+        if (File.Exists(ToFullPath(DoneMarkerPath)) && GameObject.Find("ChatCanvas") != null && GameObject.Find("ChatClient") != null && GameObject.Find("VoiceButton") != null)
         {
             return;
         }
@@ -306,12 +343,90 @@ public static class DigitalmanChatSetup
         serializedUi.FindProperty("inputField").objectReferenceValue = inputField;
         serializedUi.FindProperty("sendButton").objectReferenceValue = sendButton;
         serializedUi.FindProperty("replyText").objectReferenceValue = replyText;
+        serializedUi.FindProperty("audioSource").objectReferenceValue = EnsureAudioSource(panel.gameObject);
         serializedUi.FindProperty("minimumTalkingSeconds").floatValue = 5f;
         serializedUi.FindProperty("maximumTalkingSeconds").floatValue = 8f;
         serializedUi.FindProperty("estimatedCharactersPerSecond").floatValue = 10f;
         serializedUi.ApplyModifiedPropertiesWithoutUndo();
 
         return chatUi;
+    }
+
+    private static Button EnsureVoiceButton(Transform parent, TMP_FontAsset fontAsset, ChatUI chatUi)
+    {
+        RectTransform rect = EnsureRectTransform("VoiceButton", parent);
+        rect.anchorMin = new Vector2(0.04f, 0.02f);
+        rect.anchorMax = new Vector2(0.96f, 0.10f);
+        rect.offsetMin = Vector2.zero;
+        rect.offsetMax = Vector2.zero;
+
+        Image image = rect.GetComponent<Image>();
+        if (image == null)
+        {
+            image = rect.gameObject.AddComponent<Image>();
+        }
+
+        image.color = new Color(0.05f, 0.55f, 0.42f, 0.95f);
+        image.raycastTarget = true;
+
+        Button button = rect.GetComponent<Button>();
+        if (button == null)
+        {
+            button = rect.gameObject.AddComponent<Button>();
+        }
+
+        button.targetGraphic = image;
+        button.interactable = true;
+
+        RectTransform labelRect = EnsureRectTransform("Label", rect);
+        Stretch(labelRect);
+
+        TextMeshProUGUI label = labelRect.GetComponent<TextMeshProUGUI>();
+        if (label == null)
+        {
+            label = labelRect.gameObject.AddComponent<TextMeshProUGUI>();
+        }
+
+        label.text = "\u6309\u4f4f\u8bf4\u8bdd";
+        label.fontSize = 26f;
+        label.color = Color.white;
+        label.alignment = TextAlignmentOptions.Center;
+        label.raycastTarget = false;
+        ApplyFont(label, fontAsset);
+
+        VoiceChatClient voiceChatClient = rect.GetComponent<VoiceChatClient>();
+        if (voiceChatClient == null)
+        {
+            voiceChatClient = rect.gameObject.AddComponent<VoiceChatClient>();
+        }
+
+        SerializedObject serializedVoice = new SerializedObject(voiceChatClient);
+        serializedVoice.FindProperty("serverUrl").stringValue = VoiceServerUrl;
+        serializedVoice.FindProperty("sessionId").stringValue = "demo";
+        serializedVoice.FindProperty("timeoutSeconds").intValue = 60;
+        serializedVoice.FindProperty("sampleRate").intValue = 16000;
+        serializedVoice.FindProperty("maxRecordingSeconds").floatValue = 10f;
+        serializedVoice.FindProperty("minRecordingSeconds").floatValue = 0.5f;
+        serializedVoice.FindProperty("chatUI").objectReferenceValue = chatUi;
+        serializedVoice.FindProperty("voiceButton").objectReferenceValue = button;
+        serializedVoice.FindProperty("voiceButtonLabel").objectReferenceValue = label;
+        serializedVoice.FindProperty("statusText").objectReferenceValue = label;
+        serializedVoice.ApplyModifiedPropertiesWithoutUndo();
+
+        EditorUtility.SetDirty(voiceChatClient);
+        return button;
+    }
+
+    private static AudioSource EnsureAudioSource(GameObject gameObject)
+    {
+        AudioSource audioSource = gameObject.GetComponent<AudioSource>();
+        if (audioSource == null)
+        {
+            audioSource = gameObject.AddComponent<AudioSource>();
+        }
+
+        audioSource.playOnAwake = false;
+        return audioSource;
     }
 
     private static UIHealthCheck EnsureHealthCheck(GameObject canvasObject, TMP_InputField inputField, Button sendButton, TextMeshProUGUI replyText)
